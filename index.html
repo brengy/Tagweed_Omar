@@ -1,0 +1,2291 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل التجويد المبسط الشامل | الطالب: عمر عبدالباقي - إشراف: د. محمود عادل</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600;700;800;900&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-emerald: #0d5c46;
+            --primary-dark: #073b2c;
+            --primary-light: #167a5d;
+            --accent-gold: #c9983e;
+            --accent-gold-light: #f3e5b8;
+            --accent-gold-dark: #a07422;
+            --bg-cream: #fbf9f4;
+            --bg-card: #ffffff;
+            --text-main: #1f2937;
+            --text-muted: #4b5563;
+            --border-color: #e5e0d3;
+            --border-gold: #e2c98d;
+            
+            --tajweed-ghunnah: #22c55e;
+            --tajweed-madd: #ef4444;
+            --tajweed-qalqalah: #0284c7;
+            --tajweed-tafkheem: #b45309;
+            --tajweed-ikhfa: #10b981;
+            --tajweed-idgham: #8b5cf6;
+            
+            --shadow-sm: 0 2px 8px rgba(13, 92, 70, 0.06);
+            --shadow-md: 0 6px 20px rgba(13, 92, 70, 0.1);
+            --shadow-lg: 0 12px 32px rgba(13, 92, 70, 0.14);
+            --radius-md: 14px;
+            --radius-lg: 20px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        [data-theme="dark"] {
+            --primary-emerald: #148062;
+            --primary-dark: #0a4736;
+            --primary-light: #1ea37d;
+            --accent-gold: #d4a754;
+            --accent-gold-light: #3a2e15;
+            --accent-gold-dark: #e8bd6a;
+            --bg-cream: #0f1715;
+            --bg-card: #16221f;
+            --text-main: #f3f4f6;
+            --text-muted: #9ca3af;
+            --border-color: #273833;
+            --border-gold: #735925;
+            --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+            --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4);
+            --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.6);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-cream);
+            color: var(--text-main);
+            line-height: 1.8;
+            overflow-x: hidden;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .quran-text {
+            font-family: 'Amiri Quran', 'Scheherazade New', serif;
+            font-size: 1.55rem;
+            line-height: 2.2;
+            color: var(--primary-emerald);
+            letter-spacing: 0.5px;
+            display: inline-block;
+        }
+
+        [data-theme="dark"] .quran-text {
+            color: #4ade80;
+        }
+
+        .container {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .top-navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+
+        [data-theme="dark"] .top-navbar {
+            background: rgba(22, 34, 31, 0.92);
+        }
+
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 0;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--primary-emerald);
+            font-weight: 800;
+            font-size: 1.35rem;
+        }
+
+        [data-theme="dark"] .brand-logo {
+            color: var(--accent-gold);
+        }
+
+        .brand-logo i {
+            font-size: 1.8rem;
+            color: var(--accent-gold);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 16px;
+            list-style: none;
+        }
+
+        @media (max-width: 900px) {
+            .nav-links { display: none; }
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 600;
+            font-size: 0.95rem;
+            padding: 6px 12px;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover, .nav-links a.active {
+            color: var(--primary-emerald);
+            background: rgba(13, 92, 70, 0.08);
+        }
+
+        [data-theme="dark"] .nav-links a:hover, [data-theme="dark"] .nav-links a.active {
+            color: var(--accent-gold);
+            background: rgba(201, 152, 62, 0.15);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-icon {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            color: var(--text-main);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .btn-icon:hover {
+            color: var(--accent-gold);
+            border-color: var(--accent-gold);
+            transform: translateY(-2px);
+        }
+
+        /* Hero */
+        .hero-section {
+            position: relative;
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary-emerald) 60%, var(--primary-light) 100%);
+            color: white;
+            padding: 65px 0 55px 0;
+            border-radius: 0 0 35px 35px;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .hero-pattern {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: radial-gradient(rgba(201, 152, 62, 0.18) 1.5px, transparent 0);
+            background-size: 24px 24px;
+            opacity: 0.6;
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(201, 152, 62, 0.25);
+            border: 1px solid var(--accent-gold);
+            color: #ffd885;
+            padding: 6px 18px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            margin-bottom: 18px;
+            backdrop-filter: blur(4px);
+        }
+
+        .hero-title {
+            font-family: 'Amiri', serif;
+            font-size: 2.9rem;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 12px;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.25);
+        }
+
+        .hero-subtitle {
+            font-size: 1.12rem;
+            color: #e2e8f0;
+            max-width: 780px;
+            margin: 0 auto 30px auto;
+            font-weight: 400;
+        }
+
+        .dedication-box {
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1.5px solid rgba(201, 152, 62, 0.5);
+            border-radius: var(--radius-lg);
+            padding: 22px 30px;
+            max-width: 840px;
+            margin: 0 auto 25px auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: center;
+            gap: 20px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .dedication-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-align: right;
+        }
+
+        .dedication-avatar {
+            width: 54px;
+            height: 54px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent-gold) 0%, #ffe29a 100%);
+            color: var(--primary-dark);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            border: 2px solid white;
+        }
+
+        .dedication-label {
+            font-size: 0.85rem;
+            color: #fde68a;
+            font-weight: 600;
+        }
+
+        .dedication-name {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: #ffffff;
+            font-family: 'Amiri', serif;
+        }
+
+        .dedication-divider {
+            width: 1px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        @media (max-width: 768px) {
+            .dedication-divider { display: none; }
+            .hero-title { font-size: 2.1rem; }
+            .dedication-box { flex-direction: column; align-items: flex-start; }
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .stat-chip {
+            background: rgba(0, 0, 0, 0.25);
+            padding: 7px 16px;
+            border-radius: 20px;
+            font-size: 0.88rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #e2e8f0;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .stat-chip i { color: var(--accent-gold); }
+
+        /* Search Toolbar */
+        .toolbar-wrapper {
+            margin: -25px auto 35px auto;
+            position: relative;
+            z-index: 10;
+        }
+
+        .search-card {
+            background: var(--bg-card);
+            border-radius: var(--radius-lg);
+            padding: 18px 24px;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--border-gold);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .search-input-group {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .search-input-group i.search-icon {
+            position: absolute;
+            right: 18px;
+            color: var(--accent-gold);
+            font-size: 1.2rem;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 13px 50px 13px 20px;
+            border-radius: 12px;
+            border: 1.5px solid var(--border-color);
+            background: var(--bg-cream);
+            color: var(--text-main);
+            font-size: 0.98rem;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: var(--primary-emerald);
+            box-shadow: 0 0 0 3px rgba(13, 92, 70, 0.15);
+            background: var(--bg-card);
+        }
+
+        .filter-tags {
+            display: flex;
+            gap: 8px;
+            overflow-x: auto;
+            padding-bottom: 4px;
+            scrollbar-width: thin;
+        }
+
+        .filter-btn {
+            background: var(--bg-cream);
+            border: 1px solid var(--border-color);
+            color: var(--text-muted);
+            padding: 6px 15px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: var(--transition);
+        }
+
+        .filter-btn:hover, .filter-btn.active {
+            background: var(--primary-emerald);
+            color: white;
+            border-color: var(--primary-emerald);
+        }
+
+        /* Layout Grid */
+        .content-grid {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        @media (max-width: 992px) {
+            .content-grid { grid-template-columns: 1fr; }
+            .sidebar-nav { display: none; }
+        }
+
+        .sidebar-nav {
+            position: sticky;
+            top: 75px;
+            height: calc(100vh - 90px);
+            overflow-y: auto;
+            background: var(--bg-card);
+            border-radius: var(--radius-lg);
+            padding: 18px;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .sidebar-title {
+            font-size: 1rem;
+            font-weight: 800;
+            color: var(--primary-emerald);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+
+        [data-theme="dark"] .sidebar-title { color: var(--accent-gold); }
+
+        .sidebar-menu {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .sidebar-menu li a {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 9px 12px;
+            border-radius: 10px;
+            color: var(--text-main);
+            text-decoration: none;
+            font-size: 0.88rem;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .sidebar-menu li a:hover, .sidebar-menu li a.active {
+            background: rgba(13, 92, 70, 0.1);
+            color: var(--primary-emerald);
+            transform: translateX(-4px);
+        }
+
+        [data-theme="dark"] .sidebar-menu li a:hover, [data-theme="dark"] .sidebar-menu li a.active {
+            background: rgba(201, 152, 62, 0.15);
+            color: var(--accent-gold);
+        }
+
+        .sidebar-menu li a .badge-num {
+            background: var(--border-color);
+            font-size: 0.72rem;
+            padding: 2px 6px;
+            border-radius: 8px;
+            color: var(--text-muted);
+        }
+
+        /* Chapters */
+        .chapter-card {
+            background: var(--bg-card);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-md);
+            margin-bottom: 30px;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+
+        .chapter-card:hover {
+            box-shadow: var(--shadow-lg);
+            border-color: var(--border-gold);
+        }
+
+        .chapter-header {
+            background: linear-gradient(to left, rgba(13, 92, 70, 0.06), rgba(201, 152, 62, 0.12));
+            border-bottom: 1.5px solid var(--border-color);
+            padding: 18px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+        }
+
+        [data-theme="dark"] .chapter-header {
+            background: linear-gradient(to left, rgba(20, 128, 98, 0.15), rgba(201, 152, 62, 0.15));
+        }
+
+        .chapter-title-wrap {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .chapter-number {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            background: var(--primary-emerald);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 1.1rem;
+            font-family: 'Amiri', serif;
+            box-shadow: 0 4px 10px rgba(13, 92, 70, 0.3);
+        }
+
+        .chapter-title {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--primary-emerald);
+            font-family: 'Amiri', serif;
+        }
+
+        [data-theme="dark"] .chapter-title { color: var(--accent-gold); }
+
+        .chapter-body { padding: 25px; }
+
+        .rule-block {
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px dashed var(--border-color);
+        }
+
+        .rule-block:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .rule-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--primary-light);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        [data-theme="dark"] .rule-title { color: #5eead4; }
+
+        .rule-definition {
+            background: var(--bg-cream);
+            border-right: 4px solid var(--accent-gold);
+            padding: 12px 18px;
+            border-radius: 0 10px 10px 0;
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+            color: var(--text-main);
+        }
+
+        .examples-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 14px;
+            margin-top: 12px;
+        }
+
+        .example-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 14px;
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .example-box:hover {
+            border-color: var(--accent-gold);
+            box-shadow: var(--shadow-sm);
+            transform: translateY(-2px);
+        }
+
+        .example-quran {
+            text-align: center;
+            padding: 8px;
+            background: var(--bg-cream);
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+        }
+
+        .example-rule-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            padding-top: 6px;
+        }
+
+        .tag-badge {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 0.76rem;
+            font-weight: 700;
+        }
+
+        .tag-izhar { background: #e0f2fe; color: #0369a1; }
+        .tag-idgham { background: #f3e8ff; color: #6b21a8; }
+        .tag-iqlab { background: #fef3c7; color: #92400e; }
+        .tag-ikhfa { background: #dcfce7; color: #166534; }
+        .tag-madd { background: #fee2e2; color: #991b1b; }
+        .tag-qalqalah { background: #e0f7fa; color: #006064; }
+        .tag-tafkheem { background: #ffedd5; color: #9a3412; }
+        .tag-ghunnah { background: #d1fae5; color: #065f46; }
+
+        .matn-box {
+            background: linear-gradient(135deg, #fbf7ee 0%, #f5ecd8 100%);
+            border: 1.5px solid var(--accent-gold);
+            border-radius: var(--radius-md);
+            padding: 16px;
+            margin: 18px 0;
+            text-align: center;
+            color: #5c3e08;
+            box-shadow: inset 0 2px 6px rgba(201, 152, 62, 0.15);
+        }
+
+        [data-theme="dark"] .matn-box {
+            background: linear-gradient(135deg, #231c0e 0%, #2f2513 100%);
+            border-color: var(--accent-gold-dark);
+            color: #fed7aa;
+        }
+
+        .matn-header {
+            font-weight: 800;
+            font-size: 0.9rem;
+            color: var(--accent-gold-dark);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        .matn-verse {
+            font-family: 'Amiri', serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            line-height: 1.85;
+        }
+
+        .studio-section {
+            background: var(--bg-card);
+            border-radius: var(--radius-lg);
+            border: 2px solid var(--accent-gold);
+            box-shadow: var(--shadow-lg);
+            padding: 30px;
+            margin-bottom: 40px;
+        }
+
+        .studio-header { text-align: center; margin-bottom: 20px; }
+        .studio-title { font-family: 'Amiri', serif; font-size: 1.85rem; color: var(--primary-emerald); font-weight: 800; }
+        [data-theme="dark"] .studio-title { color: var(--accent-gold); }
+
+        .tajweed-legend {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 20px;
+            padding: 12px;
+            background: var(--bg-cream);
+            border-radius: 12px;
+        }
+
+        .legend-item { display: flex; align-items: center; gap: 6px; font-size: 0.84rem; font-weight: 700; }
+        .color-dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+        .dot-ghunnah { background-color: var(--tajweed-ghunnah); }
+        .dot-madd { background-color: var(--tajweed-madd); }
+        .dot-qalqalah { background-color: var(--tajweed-qalqalah); }
+        .dot-tafkheem { background-color: var(--tajweed-tafkheem); }
+        .dot-ikhfa { background-color: var(--tajweed-ikhfa); }
+        .dot-idgham { background-color: var(--tajweed-idgham); }
+
+        .interactive-verse-display {
+            background: var(--bg-cream);
+            border: 2px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            text-align: center;
+            min-height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 18px;
+        }
+
+        .interactive-verse-text {
+            font-family: 'Amiri Quran', serif;
+            font-size: 1.9rem;
+            line-height: 2.4;
+            cursor: pointer;
+        }
+
+        .taj-word {
+            padding: 2px 5px;
+            border-radius: 6px;
+            transition: var(--transition);
+            display: inline-block;
+        }
+
+        .taj-word:hover {
+            background: rgba(201, 152, 62, 0.2);
+            transform: scale(1.05);
+        }
+
+        .c-ghunnah { color: #16a34a; font-weight: bold; }
+        .c-madd { color: #dc2626; font-weight: bold; text-decoration: underline wavy #f87171 1.5px; }
+        .c-qalqalah { color: #0284c7; font-weight: bold; }
+        .c-tafkheem { color: #b45309; font-weight: bold; }
+        .c-ikhfa { color: #059669; font-weight: bold; }
+        .c-idgham { color: #7c3aed; font-weight: bold; }
+        .c-iqlab { color: #d97706; font-weight: bold; }
+
+        .verse-explanation-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-gold);
+            border-radius: 12px;
+            padding: 14px 18px;
+            font-size: 0.92rem;
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        /* Quiz */
+        .quiz-section {
+            background: var(--bg-card);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-md);
+            padding: 30px;
+            margin-bottom: 45px;
+        }
+
+        .quiz-header { text-align: center; margin-bottom: 25px; }
+        .quiz-badge {
+            background: rgba(13, 92, 70, 0.1);
+            color: var(--primary-emerald);
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            font-weight: 700;
+        }
+
+        .quiz-card {
+            background: var(--bg-cream);
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-color);
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .quiz-question {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .quiz-options {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        @media (max-width: 600px) {
+            .quiz-options { grid-template-columns: 1fr; }
+        }
+
+        .quiz-option-btn {
+            background: var(--bg-card);
+            border: 1.5px solid var(--border-color);
+            border-radius: 10px;
+            padding: 10px 15px;
+            font-size: 0.92rem;
+            font-weight: 600;
+            color: var(--text-main);
+            cursor: pointer;
+            text-align: right;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .quiz-option-btn:hover {
+            border-color: var(--primary-emerald);
+            background: rgba(13, 92, 70, 0.04);
+        }
+
+        .quiz-option-btn.correct {
+            background: #dcfce7 !important;
+            border-color: #16a34a !important;
+            color: #14532d !important;
+        }
+
+        .quiz-option-btn.wrong {
+            background: #fee2e2 !important;
+            border-color: #ef4444 !important;
+            color: #7f1d1d !important;
+        }
+
+        .quiz-feedback {
+            margin-top: 12px;
+            padding: 10px 14px;
+            border-radius: 8px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            display: none;
+        }
+
+        .quiz-feedback.show { display: block; }
+        .quiz-feedback.success { background: #f0fdf4; color: #166534; border: 1px solid #bbf7d0; }
+        .quiz-feedback.error { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+
+        .quiz-result-card {
+            background: linear-gradient(135deg, var(--bg-card) 0%, var(--bg-cream) 100%);
+            border: 2px solid var(--accent-gold);
+            border-radius: var(--radius-lg);
+            padding: 30px;
+            text-align: center;
+            display: none;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .quiz-result-card.active { display: block; }
+
+        .cert-stamp {
+            width: 70px;
+            height: 70px;
+            background: var(--accent-gold);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin: 0 auto 15px auto;
+            box-shadow: 0 4px 15px rgba(201, 152, 62, 0.4);
+        }
+
+        .tajweed-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 18px 0;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .tajweed-table th {
+            background: var(--primary-emerald);
+            color: white;
+            padding: 12px 15px;
+            font-size: 0.92rem;
+            font-weight: 700;
+            text-align: right;
+        }
+
+        .tajweed-table td {
+            padding: 10px 15px;
+            border-bottom: 1px solid var(--border-color);
+            background: var(--bg-card);
+            font-size: 0.88rem;
+        }
+
+        .tajweed-table tr:nth-child(even) td { background: var(--bg-cream); }
+
+        .site-footer {
+            background: var(--primary-dark);
+            color: white;
+            padding: 45px 0 25px 0;
+            border-top: 4px solid var(--accent-gold);
+            margin-top: 50px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 35px;
+            margin-bottom: 35px;
+        }
+
+        @media (max-width: 768px) {
+            .footer-grid { grid-template-columns: 1fr; }
+        }
+
+        .footer-brand {
+            font-family: 'Amiri', serif;
+            font-size: 1.5rem;
+            color: var(--accent-gold);
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .footer-desc {
+            color: #cbd5e1;
+            font-size: 0.88rem;
+            line-height: 1.8;
+            margin-bottom: 18px;
+        }
+
+        .footer-title {
+            font-size: 1.05rem;
+            color: #fde68a;
+            margin-bottom: 14px;
+            font-weight: 700;
+            position: relative;
+            padding-bottom: 6px;
+        }
+
+        .footer-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 30px;
+            height: 2px;
+            background: var(--accent-gold);
+        }
+
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .footer-links a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 0.88rem;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--accent-gold);
+            transform: translateX(-4px);
+        }
+
+        .footer-credits-box {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(201, 152, 62, 0.4);
+            border-radius: 12px;
+            padding: 14px 18px;
+            margin-top: 10px;
+        }
+
+        .footer-credits-box p {
+            font-size: 0.88rem;
+            margin-bottom: 5px;
+            color: #f1f5f9;
+        }
+
+        .footer-credits-box strong { color: #fde68a; }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 20px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+
+        .audio-bar {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            z-index: 999;
+            background: var(--bg-card);
+            border: 1.5px solid var(--accent-gold);
+            border-radius: 30px;
+            padding: 8px 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .audio-btn {
+            background: var(--primary-emerald);
+            color: white;
+            border: none;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .audio-btn:hover {
+            background: var(--accent-gold);
+            transform: scale(1.08);
+        }
+
+        @media print {
+            .top-navbar, .sidebar-nav, .search-card, .quiz-section, .btn-icon, .audio-bar, .filter-tags { display: none !important; }
+            .content-grid { grid-template-columns: 1fr; }
+            body { background: white; color: black; }
+            .hero-section { background: white; color: black; border: 2px solid #333; box-shadow: none; }
+            .dedication-name, .hero-title, .chapter-title { color: #000 !important; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Navigation Bar -->
+    <header class="top-navbar">
+        <div class="container nav-inner">
+            <a href="#hero" class="brand-logo">
+                <i class="fa-solid fa-book-quran"></i>
+                <span>بستان التجويد المبسط</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#noon-tanween" class="active">أحكام النون</a></li>
+                <li><a href="#meem-sakinah">أحكام الميم</a></li>
+                <li><a href="#mudood">المدود</a></li>
+                <li><a href="#makhaarij">المخارج والصفات</a></li>
+                <li><a href="#interactive-studio">المختبر التفاعلي</a></li>
+                <li><a href="#tajweed-quiz">اختبر معلوماتك</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="btn-icon" id="themeToggle" title="تبديل الوضع الليلي / النهاري">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="btn-icon" onclick="window.print()" title="طباعة أو حفظ بصيغة PDF">
+                    <i class="fa-solid fa-print"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with Student & Supervisor Details -->
+    <section id="hero" class="hero-section">
+        <div class="hero-pattern"></div>
+        <div class="container hero-content">
+            <div class="hero-badge">
+                <i class="fa-solid fa-star-and-crescent"></i>
+                <span>الموسوعة الشاملة والميسرة في علم التجويد</span>
+            </div>
+            
+            <h1 class="hero-title">بُـسْـتَـانُ الـتَّـجْـوِيـدِ الـمُـبَـسَّـط</h1>
+            <p class="hero-subtitle">
+                مرجع تعليمي تفاعلي متكامل يجمع بين دقة القواعد التأصيلية وسهولة العرض التوضيحي بالرسم العثماني والأمثلة القرآنية التطبيقية برواية حفص عن عاصم من طريق الشاطبية.
+            </p>
+
+            <!-- Prominent Dedication & Attribution Card -->
+            <div class="dedication-box">
+                <div class="dedication-item">
+                    <div class="dedication-avatar">
+                        <i class="fa-solid fa-user-graduate"></i>
+                    </div>
+                    <div>
+                        <div class="dedication-label">إعــداد وتنسيق الـطـالـب</div>
+                        <div class="dedication-name">عمر عبدالباقي</div>
+                    </div>
+                </div>
+
+                <div class="dedication-divider"></div>
+
+                <div class="dedication-item">
+                    <div class="dedication-avatar">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                    </div>
+                    <div>
+                        <div class="dedication-label">تـحـت إشــراف ومراجعة</div>
+                        <div class="dedication-name">فضيلة الشيخ الدكتور / محمود عادل</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-chip"><i class="fa-solid fa-layer-group"></i> 11 باباً تعليمياً مفصلاً</div>
+                <div class="stat-chip"><i class="fa-solid fa-quran"></i> أكثر من 100 مثال قرآني موثق</div>
+                <div class="stat-chip"><i class="fa-solid fa-wand-magic-sparkles"></i> مختبر ألوان التجويد التفاعلي</div>
+                <div class="stat-chip"><i class="fa-solid fa-circle-question"></i> اختبار تقييمي تفاعلي فوري</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search & Filter Toolbar -->
+    <div class="container toolbar-wrapper">
+        <div class="search-card">
+            <div class="search-input-group">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" id="tajweedSearch" class="search-input" placeholder="ابحث في جميع الأحكام، الحروف، القواعد، أو الأمثلة القرآنية (مثلاً: الإقلاب، حروف القلقلة، الراء المرققة، مد لازم...)">
+            </div>
+            
+            <div class="filter-tags">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="noon">أحكام النون والتنوين</button>
+                <button class="filter-btn" data-filter="meem">أحكام الميم الساكنة</button>
+                <button class="filter-btn" data-filter="mudood">أحكام المدود</button>
+                <button class="filter-btn" data-filter="makhaarij">المخارج والصفات</button>
+                <button class="filter-btn" data-filter="tafkheem">التفخيم والترقيق</button>
+                <button class="filter-btn" data-filter="laam">اللامات السواكن</button>
+                <button class="filter-btn" data-filter="waqf">الوقف والابتداء</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content Container -->
+    <main class="container content-grid">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar-nav">
+            <div class="sidebar-title">
+                <i class="fa-solid fa-list-ul"></i>
+                <span>فهرس الأبواب التجويدية</span>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="#intro" class="active"><span>١. مدخل إلى علم التجويد</span> <span class="badge-num">مقدمة</span></a></li>
+                <li><a href="#noon-tanween"><span>٢. النون الساكنة والتنوين</span> <span class="badge-num">٤ أحكام</span></a></li>
+                <li><a href="#meem-sakinah"><span>٣. أحكام الميم الساكنة</span> <span class="badge-num">٣ أحكام</span></a></li>
+                <li><a href="#noon-meem-mushaddad"><span>٤. الميم والنون المشددتان</span> <span class="badge-num">الغنة</span></a></li>
+                <li><a href="#laam-sakinah"><span>٥. أحكام اللامات السواكن</span> <span class="badge-num">٥ أنواع</span></a></li>
+                <li><a href="#makhaarij"><span>٦. مخارج الحروف العربية</span> <span class="badge-num">١٧ مخرجاً</span></a></li>
+                <li><a href="#sifaat"><span>٧. صفات الحروف العربية</span> <span class="badge-num">١٧ صفة</span></a></li>
+                <li><a href="#tafkheem-tarqeeq"><span>٨. التفخيم والترقيق</span> <span class="badge-num">أحكام الراء</span></a></li>
+                <li><a href="#mudood"><span>٩. أحكام المدود وتفصيلاتها</span> <span class="badge-num">فرعي وأصلي</span></a></li>
+                <li><a href="#relations"><span>١٠. علاقات الحروف</span> <span class="badge-num">تماثل وتجانس</span></a></li>
+                <li><a href="#waqf-ibtida"><span>١١. الوقف والابتداء والسكت</span> <span class="badge-num">أنواع الوقف</span></a></li>
+                <li><a href="#interactive-studio" style="color:var(--accent-gold-dark);"><span>✨ المختبر والترميز اللوني</span> <span class="badge-num">تفاعلي</span></a></li>
+                <li><a href="#tajweed-quiz" style="color:var(--primary-emerald);"><span>🎯 الاختبار التفاعلي والشهادة</span> <span class="badge-num">تقييم</span></a></li>
+            </ul>
+        </aside>
+
+        <!-- Chapters Column -->
+        <div class="chapters-wrapper" id="chaptersContainer">
+    
+            <!-- 1. Introduction -->
+            <section id="intro" class="chapter-card" data-category="intro">
+                <div class="chapter-header">
+                    <div class="chapter-title-wrap">
+                        <div class="chapter-number">١</div>
+                        <h2 class="chapter-title">مدخل تمهيدي إلى علم التجويد</h2>
+                    </div>
+                    <span class="tag-badge tag-izhar">المبادئ العشرة</span>
+                </div>
+                <div class="chapter-body">
+                    <div class="rule-block">
+                        <h3 class="rule-title"><i class="fa-solid fa-compass"></i> تعريف التجويد وحكمه الشرعي</h3>
+                        <div class="rule-definition">
+                            <strong>التجويد لغةً:</strong> التّحسين والإتقان، يقال: جَوَّد الشيء أي حسَّنه وأتى به جيداً.<br>
+                            <strong>التجويد اصطلاحاً:</strong> إخراج كل حرف من مخرجه الصحيح مع إعطائه حقَّه من الصفات اللازمة (كالجهر والشدة والاستعلاء) ومستحقَّه من الصفات العارضة (كالتفخيم والترقيق والإدغام والمد).
+                        </div>
+                        <p style="margin-bottom: 12px;">
+                            <strong>حكم تعلّمه:</strong> 
+                            معرفة قواعده وأحكامه النظرية <em>فرض كفاية</em> على الأمة، أما العمل به وتطبيقه أثناء تلاوة القرآن الكريم فهو <em>فرض عين</em> على كل مسلم ومسلمة يقرأ القرآن، لقوله تعالى: <span class="quran-text">﴿وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا﴾</span> [المزمل: 4].
+                        </p>
+                    </div>
+
+                    <div class="matn-box">
+                        <div class="matn-header"><i class="fa-solid fa-scroll"></i> من منظومة المقدمة الجزرية للإمام ابن الجزري رحمه الله:</div>
+                        <div class="matn-verse">
+                            وَالأَخْـذُ بِالتَّـجْوِيـدِ حَتْـمٌ لازِمُ ... مَنْ لَمْ يُجَوِّدِ الْقُرَانَ آثِـمُ<br>
+                            لأَنَّــهُ بِــهِ الإِلَـهُ أَنْـزَلا ... وَهَـكَـذَا مِنْـهُ إِلَيْنَـا وَصَـلا
+                        </div>
+                    </div>
+
+                    <div class="rule-block">
+                        <h3 class="rule-title"><i class="fa-solid fa-triangle-exclamation"></i> اللحن في القرآن الكريم وأقسامه</h3>
+                        <div class="examples-grid">
+                            <div class="example-box">
+                                <strong style="color:#b91c1c;"><i class="fa-solid fa-xmark"></i> اللحن الجلي (الخطأ الظاهر)</strong>
+                                <p style="font-size: 0.88rem;">خطأ يطرأ على اللفظ فيخل بالمبنى سواء أخل بالمعنى أم لم يخل، كتغيير حركة (ضم تاء <em>أنعمتَ</em>) أو إبدال حرف بحرف (نطق <em>الطاء</em> <em>تاءً</em>). <strong>حكمه:</strong> حرام بالإجماع.</p>
+                            </div>
+                            <div class="example-box">
+                                <strong style="color:#d97706;"><i class="fa-solid fa-circle-exclamation"></i> اللحن الخفي (الخطأ المستتر)</strong>
+                                <p style="font-size: 0.88rem;">خطأ يطرأ على كمال اللفظ وصفاته التجميلية دون الإخلال بالمبنى، كترك الغنة، أو قصر المد الواجب، أو ترك ترقيق الراء المرققة. <strong>حكمه:</strong> مكروه ومعيب عند أهل الفن.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="rule-block">
+                        <h3 class="rule-title"><i class="fa-solid fa-gauge-high"></i> مراتب القراءة والاستعاذة</h3>
+                        <p style="font-size: 0.92rem; margin-bottom: 10px;">
+                            <strong>مراتب القراءة الصحيحة ثلاث يدور حولها الترتيل:</strong>
+                            ١. <em>التحقيق:</em> القراءة ببطء واطمئنان مع تدبر المعاني وإعطاء الحروف حقها (مقام التعليم).
+                            ٢. <em>التدوير:</em> القراءة بحالة متوسطة بين الاطمئنان والسرعة.
+                            ٣. <em>الحدر:</em> القراءة السريعة مع المحافظة التامة على أحكام التجويد دون دمج الحروف.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. Noon Sakinah & Tanween -->
+            <section id="noon-tanween" class="chapter-card" data-category="noon">
+                <div class="chapter-header">
+                    <div class="chapter-title-wrap">
+                        <div class="chapter-number">٢</div>
+                        <h2 class="chapter-title">أحكام النون الساكنة والتنوين</h2>
+                    </div>
+                    <span class="tag-badge tag-ikhfa">٤ أحكام رئيسية</span>
+                </div>
+                <div class="chapter-body">
+                    
+                    <!-- Rule 1: Izhar -->
+                    <div class="rule-block">
+                        <h3 class="rule-title"><span class="tag-badge tag-izhar">١. الإظهار الحلقي</span> البيان والوضوح التام</h3>
+                        <div class="rule-definition">
+                            <strong>لغة:</strong> البيان والظهور. <strong>اصطلاحاً:</strong> إخراج النون الساكنة أو التنوين من مخرجها بغير غنة ظاهرة ولا وقف ولا سكت إذا تلاها أحد حروف الحلق الستة.
+                            <br><strong>حروفه ستة:</strong> مجموعة في أوائل الكلمات: <span style="color:var(--accent-gold-dark); font-weight: bold;">(أَخي هَاكَ عِلْماً حَازَهُ غَيْرُ خَاسِرِ)</span> وهي: [ الهمزة (ء) - الهاء (هـ) - العين (ع) - الحاء (ح) - الغين (غ) - الخاء (خ) ].
+                        </div>
+                        <div class="examples-grid">
+                            <div class="example-box">
+                                <span class="tag-badge tag-izhar">مع الهمزة</span>
+                                <div class="example-quran"><span class="quran-text">﴿مَنْ <span class="c-tafkheem">آمَنَ</span>﴾</span> | <span class="quran-text">﴿يَنْ<span class="c-tafkheem">أَوْ</span>نَ﴾</span> | <span class="quran-text">﴿كُفُوًا <span class="c-tafkheem">أَ</span>حَدٌ﴾</span></div>
+                                <div class="example-rule-info"><span>النون/التنوين + همزة</span><span>إظهار حلقي</span></div>
+                            </div>
+                            <div class="example-box">
+                                <span class="tag-badge tag-izhar">مع الهاء والعين</span>
+                                <div class="example-quran"><span class="quran-text">﴿مِنْ <span class="c-tafkheem">هَـٰ</span>دٍ﴾</span> | <span class="quran-text">﴿مِنْ <span class="c-tafkheem">عِ</span>لْمٍ﴾</span> | <span class="quran-text">﴿أَنْ<span class="c-tafkheem">عَمْ</span>تَ﴾</span></div>
+                                <div class="example-rule-info"><span>في كلمة وكلمتين</span><span>إظهار حلقي</span></div>
+                            </div>
+                            <div class="example-box">
+                                <span class="tag-badge tag-izhar">مع الحاء والغين والخاء</span>
+                                <div class="example-quran"><span class="quran-text">﴿عَلِيمٌ <span class="c-tafkheem">حَ</span>كِيمٌ﴾</span> | <span class="quran-text">﴿مِنْ <span class="c-tafkheem">غِ</span>لٍّ﴾</span> | <span class="quran-text">﴿وَالْمُنْ<span class="c-tafkheem">خَ</span>نِقَةُ﴾</span></div>
+                                <div class="example-rule-info"><span>تنوين + ح / غ / خ</span><span>إظهار حلقي</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Rule 2: Idgham -->
+                    <div class="rule-block">
+                        <h3 class="rule-title"><span class="tag-badge tag-idgham">٢. الإدغام</span> الدمج والوصل</h3>
+                        <div class="rule-definition">
+                            <strong>لغة:</strong> الإدخال. <strong>اصطلاحاً:</strong> التقاء حرف ساكن بحرف متحرك بحيث يصيران حرفاً واحداً مشدداً من جنس الثاني يرتفع عنه المخرج ارتفاعة واحدة.
+                            <br><strong>حروفه ستة:</strong> مجموعة في لفظ <span style="color:var(--accent-gold-dark); font-weight: bold;">(يَرْمَلُونَ)</span>، ولا يكون الإدغام إلا في <strong>كلمتين</strong>.
+                        </div>
+                        
+                        <div style="margin-top: 15px;">
+                            <h4 style="color:var(--primary-emerald); font-size:1.05rem; margin-bottom:8px;">أقسام الإدغام من حيث الغنة:</h4>
+                            <div class="examples-grid">
+                                <div class="example-box">
+                                    <span class="tag-badge tag-idgham">إدغام بغنة (يَنْمُو)</span>
+                                    <p style="font-size:0.85rem;">إدغام ناقص مع (الياء والواو) لبقاء صفة الغنة، وإدغام كامل مع (النون والميم).</p>
+                                    <div class="example-quran"><span class="quran-text">﴿مَن <span class="c-idgham">يَ</span>قُولُ﴾</span> | <span class="quran-text">﴿مِن <span class="c-idgham">وَّ</span>الٍ﴾</span> | <span class="quran-text">﴿مِّن <span class="c-ghunnah">نِّ</span>عْمَةٍ﴾</span></div>
+                                </div>
+                                <div class="example-box">
+                                    <span class="tag-badge tag-idgham">إدغام بغير غنة (ل، ر)</span>
+                                    <p style="font-size:0.85rem;">إدغام كامل لذهاب الحرف (النون) وصفته (الغنة) بالكلية.</p>
+                                    <div class="example-quran"><span class="quran-text">﴿مِّن <span class="c-tafkheem">رَّ</span>بِّهِمْ﴾</span> | <span class="quran-text">﴿هُدًى <span class="c-tafkheem">لِّ</span>لْمُتَّقِينَ﴾</span></div>
+                                </div>
+                                <div class="example-box" style="border:1.5px solid #ef4444;">
+                                    <span class="tag-badge tag-izhar" style="background:#fee2e2; color:#991b1b;">تنبيه: الإظهار المطلق</span>
+                                    <p style="font-size:0.85rem;">إذا اجتمعت النون مع حرف الإدغام في <strong>كلمة واحدة</strong> وجب الإظهار لئلا يلتبس بالمضاعف، ووردت في القرآن في 4 كلمات فقط:</p>
+                                    <div class="example-quran"><span class="quran-text">﴿دُنْيَا﴾</span> | <span class="quran-text">﴿بُنْيَانٌ﴾</span> | <span class="quran-text">﴿قِنْوَانٌ﴾</span> | <span class="quran-text">﴿صِنْوَانٌ﴾</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Rule 3: Iqlab -->
+                    <div class="rule-block">
+                        <h3 class="rule-title"><span class="tag-badge tag-iqlab">٣. الإقلاب (القلب)</span> التحويل إلى ميم مخفاة</h3>
+                        <div class="rule-definition">
+                            <strong>لغة:</strong> تحويل الشيء عن وجهه. <strong>اصطلاحاً:</strong> قلب النون الساكنة أو التنوين ميماً مخفاة بغنة مقدارها حركتان إذا وقع بعدها حرف <strong>الباء (ب)</strong>.
+                            <br><strong>علامته في المصحف:</strong> وضع ميم صغيرة قائمة <span style="font-family:'Amiri'; font-size:1.2rem; color:var(--accent-gold-dark);">(مـ)</span> فوق النون أو بدل الحركة الثانية في التنوين.
+                        </div>
+                        <div class="examples-grid">
+                            <div class="example-box">
+                                <span class="tag-badge tag-iqlab">في كلمة واحدة</span>
+                                <div class="example-quran"><span class="quran-text">﴿أَن<span class="c-iqlab">بِ</span>ئْهُم﴾</span> | <span class="quran-text">﴿يُن<span class="c-iqlab">بِ</span>تُ لَكُم﴾</span></div>
+                                <div class="example-rule-info"><span>نون ساكنة بعدها باء</span><span>قلب إلى ميم بغنة</span></div>
+                            </div>
+                            <div class="example-box">
+                                <span class="tag-badge tag-iqlab">في كلمتين</span>
+                                <div class="example-quran"><span class="quran-text">﴿مِن <span class="c-iqlab">بَ</span>عْدِ﴾</span> | <span class="quran-text">﴿مِن <span class="c-iqlab">بَ</span>قْلِهَا﴾</span></div>
+                                <div class="example-rule-info"><span>نون منفصلة بعدها باء</span><span>قلب إلى ميم بغنة</span></div>
+                            </div>
+                            <div class="example-box">
+                                <span class="tag-badge tag-iqlab">مع التنوين</span>
+                                <div class="example-quran"><span class="quran-text">﴿سَمِيعٌ <span class="c-iqlab">بَ</span>صِيرٌ﴾</span> | <span class="quran-text">﴿عَلِيمٌ <span class="c-iqlab">بِ</span>ذَاتِ﴾</span></div>
+                                <div class="example-rule-info"><span>تنوين بعده باء</span><span>قلب إلى ميم بغنة</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Rule 4: Ikhfa -->
+                    <div class="rule-block">
+                        <h3 class="rule-title"><span class="tag-badge tag-ikhfa">٤. الإخفاء الحقيقي</span> الستر بين الإظهار والإدغام</h3>
+                        <div class="rule-definition">
+                            <strong>لغة:</strong> الستر. <strong>اصطلاحاً:</strong> نطق الحرف بصفة بين الإظهار والإدغام عارٍ عن التشديد مع بقاء الغنة بمقدار حركتين في الحرف الأول.
+                            <br><strong>حروفه خمسة عشر (١٥):</strong> جمعها الإمام الجمزوري في أوائل كلمات هذا البيت:
+                            <br><span style="color:var(--accent-gold-dark); font-weight: bold;">(صِفْ ذَا ثَنَا كَمْ جَادَ شَخْصٌ قَدْ سَمَا ... دُمْ طَيِّباً زِدْ فِي تُقَىً ضَعْ ظَالِمَا)</span>
+                            <br>[ ص، ذ، ث، ك، ج، ش، ق، س، د، ط، ز، ف، ت، ض، ظ ].
+                        </div>
+                        <div class="examples-grid">
+                            <div class="example-box">
+                                <span class="tag-badge tag-ikhfa">غنة مفخمة (مع حروف الاستعلاء: ص، ض، ط، ظ، ق)</span>
+                                <div class="example-quran"><span class="quran-text">﴿مِن <span class="c-tafkheem">قَ</span>بْلُ﴾</span> | <span class="quran-text">﴿عَن <span class="c-tafkheem">صَ</span>لَاتِهِمْ﴾</span> | <span class="quran-text">﴿مِّن <span class="c-tafkheem">طِ</span>ينٍ﴾</span></div>
+                                <div class="example-rule-info"><span>تتبع الغنة ما بعدها تفخيماً</span><span>إخفاء حقيقي مفخم</span></div>
+                            </div>
+                            <div class="example-box">
+                                <span class="tag-badge tag-ikhfa">غنة مرققة (مع باقي حروف الإخفاء المستفلة)</span>
+                                <div class="example-quran"><span class="quran-text">﴿مِن <span class="c-ikhfa">دُ</span>ونِ﴾</span> | <span class="quran-text">﴿كُنتُمْ﴾</span> | <span class="quran-text">﴿أَن<span class="c-ikhfa">زَ</span>لْنَا﴾</span> | <span class="quran-text">﴿مِن <span class="c-ikhfa">شَ</span>رِّ﴾</span></div>
+                                <div class="example-rule-info"><span>تتبع الغنة ما بعدها ترقيقاً</span><span>إخفاء حقيقي مرقق</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- 3. Meem Sakinah -->
+            <section id="meem-sakinah" class="chapter-card" data-category="meem">
+                <div class="chapter-header">
+                    <div class="chapter-title-wrap">
+                        <div class="chapter-number">٣</div>
+                        <h2 class="chapter-title">أحكام الميم الساكنة</h2>
+                    </div>
+                    <span class="tag-badge tag-idgham">٣ أحكام شفوية</span>
+                </div>
+                <div class="chapter-body">
+                    <p style="margin-bottom: 20px; font-size: 0.95rem;">
+                        الميم الساكنة هي الميم الخالية من الحركة (مْ)، والتي تثبت وصلاً ووقفاً، ولها عند حروف الهجاء ثلاثة أحكام، وتسمى جميعها "شفوية" لخروج الميم من الشفتين:
+                    </p>
+
+                    <div class="rule-block">
+                        <h3 class="rule-title"><span class="tag-badge tag-ikhfa">١. الإخفاء الشفوي</span> وله حرف واحد: (الباء)</h3>
+                        <div class="rule-definition">
+                            إذا وقع بعد الميم الساكنة حرف <strong>الباء (ب)</strong> جاز إخفاؤها مع الغنة بمقدار حركتين، مع تلامس الشفتين برفق دون كز شديد.
+                        </div>
+                        <div class="examples-grid">
+                            <div class="example-box">
+                                <div class="example-quran"><span class="quran-text">﴿تَرْمِيهِ<span class="c-ikhfa">م بِ</span>حِجَارَةٍ﴾</span></div>
+                                <div class="example-rule-info"><span>ميم ساكنة + باء</span><span>إخفاء شفوي</span></div>
+                            </div>
+                            <div class="example-box">
+                                <div class="example-quran"><span class="quran-text">﴿يَعْتَصِ<span class="c-ikhfa">م بِ</span>اللَّهِ﴾</span></div>
+                                <div class="example-rule-info"><span>ميم ساكنة + باء</span><span>إخفاء شفوي</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="rule-block">
+                        <h3 class="rule-title"><span class="tag-badge tag-idgham">٢. إدغام المتماثلين الصغير</span> وله حرف واحد: (الميم)</h3>
+                        <div class="rule-definition">
+                            إذا وقع بعد الميم الساكنة ميم متحركة مثلها، تدغم الأولى في الثانية لتصيرا ميماً واحدة مشددة مع الغنة حركتين.
+                        </div>
+                        <div class="examples-grid">
+                            <div class="example-box">
+                                <div class="example-quran"><span class="quran-text">﴿لَهُ<span class="c-idgham">م مَّ</span>ا يَشَاءُونَ﴾</span></div>
+                                <div class="example-rule-info"><span>ميم ساكنة + ميم متحركة</span><span>إدغام متماثلين صغير</span></div>
+                            </div>
+                            <div class="example-box">
+                                <div class="example-quran"><span class="quran-text">﴿فِي قُلُوبِهِ<span class="c-idgham">م مَّ</span>رَضٌ﴾</span></div>
+                                <div class="example-rule-info"><span>ميم + ميم مشددة</span><span>إدغام شفوي</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="rule-block">
+                        <h3 class="rule-title"><span class="tag-badge tag-izhar">٣. الإظهار الشفوي</span> وله باقي الحروف (٢٦ حرفاً)</h3>
+                        <div class="rule-definition">
+                            أن تقع الميم الساكنة وبعدها أي حرف من حروف الهجاء عدا (الباء والميم)، فتنطق الميم مظهرة بغير زيادة غنة، ويكون في كلمة واحدة أو كلمتين.
+                            <br><strong>تحذير مهم:</strong> شدة الإظهار والاحتراز عند حرفي <em>(الواو والفاء)</em> لاتحاد المخرج مع الواو وقربه مع الفاء خشية أن تسبق حركة اللسان إلى الإخفاء.
+                        </div>
+                        <div class="examples-grid">
+                            <div class="example-box">
+                                <span class="tag-badge tag-izhar">أمثلة عامة</span>
+                                <div class="example-quran"><span class="quran-text">﴿أَنْ<span class="c-tafkheem">عَمْ</span>تَ﴾</span> | <span class="quran-text">﴿لَكُمْ <span class="c-tafkheem">دِ</span>ينُكُمْ﴾</span></div>
+                            </div>
+                            <div class="example-box" style="border:1.5px solid var(--accent-gold);">
+                                <span class="tag-badge tag-izhar" style="background:#fef3c7; color:#92400e;">احتراز الواو والفاء</span>
+                                <div class="example-quran"><span class="quran-text">﴿عَلَيْهِ<span class="c-tafkheem">مْ وَ</span>لَا الضَّالِّينَ﴾</span> | <span class="quran-text">﴿هُ<span class="c-tafkheem">مْ فِ</span>يهَا﴾</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- 4. Noon & Meem Mushaddadah -->
+            <section id="noon-meem-mushaddad" class="chapter-card" data-category="noon">
+                <div class="chapter-header">
+                    <div class="chapter-title-wrap">
+                        <div class="chapter-number">٤</div>
+                        <h2 class="chapter-title">أحكام الميم والنون المشددتين</h2>
+                    </div>
+                    <span class="tag-badge tag-ghunnah">حرفا غنة مشددان</span>
+                </div>
+                <div class="chapter-body">
+                    <div class="rule-block">
+                        <h3 class="rule-title"><i class="fa-solid fa-bell"></i> وجوب الغنة بمقدار حركتين</h3>
+                        <div class="rule-definition">
+                            الحرف المشدد أصله حرفان: أولهما ساكن وثانيهما متحرك فأدغما وصارا حرفاً واحداً مشدداً كالثاني.
+                            <br><strong>الحكم:</strong> وجوب إظهار الغنة الظاهرة فيهما بمقدار حركتين وصلاً ووقفاً، ويسمى كل منهما <strong>(حرف غنة مشدد)</strong>.
+                        </div>
+                        <div class="examples-grid">
+                            <div class="example-box">
+                                <span class="tag-badge tag-ghunnah">النون المشددة (نّ)</span>
+                                <div class="example-quran"><span class="quran-text">﴿إِ<span class="c-ghunnah">نَّ</span>﴾</span> | <span class="quran-text">﴿ال<span class="c-ghunnah">نَّ</span>اسِ﴾</span> | <span class="quran-text">﴿مِنَ الْجِ<span class="c-ghunnah">نَّ</span>ةِ﴾</span></div>
+                                <div class="example-rule-info"><span>غنة بمقدار حركتين</span><span>وصلاً ووقفاً</span></div>
+                            </div>
+                            <div class="example-box">
+                                <span class="tag-badge tag-ghunnah">الميم المشددة (مّ)</span>
+                                <div class="example-quran"><span class="quran-text">﴿عَ<span class="c-ghunnah">مَّ</span> يَتَسَاءَلُونَ﴾</span> | <span class="quran-text">﴿ثُ<span class="c-ghunnah">مَّ</span>﴾</span> | <span class="quran-text">﴿يَ<span class="c-ghunnah">مُّ</span>﴾</span></div>
+                                <div class="example-rule-info"><span>غنة بمقدار حركتين</span><span>وصلاً ووقفاً</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. Laamat Sakinah -->
+            <section id="laam-sakinah" class="chapter-card" data-category="laam">
+                <div class="chapter-header">
+                    <div class="chapter-title-wrap">
+                        <div class="chapter-number">٥</div>
+                        <h2 class="chapter-title">أحكام اللامات السواكن في القرآن</h2>
+                    </div>
+                    <span class="tag-badge tag-idgham">٥ أنواع</span>
+                </div>
+                <div class="chapter-body">
+                    <p style="margin-bottom: 18px;">تنقسم اللامات الساكنة في كتاب الله تعالى إلى خمسة أنواع رئيسية:</p>
+                    
+                    <table class="tajweed-table">
+                        <thead>
+                            <tr>
+                                <th>نوع اللام</th>
+                                <th>حكم الإظهار</th>
+                                <th>حكم الإدغام</th>
+                                <th>أمثلة تطبيقية</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>١. لام التعريف (أل)</strong></td>
+                                <td><strong>قمرية:</strong> مع ١٤ حرفاً (ابْغِ حَجَّكَ وَخَفْ عَقِيمَهُ)</td>
+                                <td><strong>شمسية:</strong> مع ١٤ حرفاً (طِبْ ثُمَّ صِلْ رَحْماً...)</td>
+                                <td>القمرية: <span class="quran-text">﴿الْقَمَرُ﴾</span>، <span class="quran-text">﴿الْأَرْضُ﴾</span><br>الشمسية: <span class="quran-text">﴿الشَّمْسُ﴾</span>، <span class="quran-text">﴿التَّوَّابُ﴾</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>٢. لام الفعل</strong></td>
+                                <td>الأصل فيها الإظهار وجوباً سواء كانت في فعل ماضٍ أو مضارع أو أمر</td>
+                                <td>تدغم إذا جاء بعدها (لام) أو (راء) فقط</td>
+                                <td>إظهار: <span class="quran-text">﴿قُلْ نَعَمْ﴾</span>، <span class="quran-text">﴿أَنزَلْنَاهُ﴾</span><br>إدغام: <span class="quran-text">﴿قُل رَّبِّ﴾</span>، <span class="quran-text">﴿قُل لَّكُم﴾</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>٣. لام الحرف</strong></td>
+                                <td>في كلمتي (هَلْ، بَلْ): تظهر مع كافة الحروف</td>
+                                <td>تدغم في اللام والراء فقط (ولا توجد راء بعد هل)</td>
+                                <td>إظهار: <span class="quran-text">﴿هَلْ تَرَىٰ﴾</span>، <span class="quran-text">﴿بَلْ هُمْ﴾</span><br>إدغام: <span class="quran-text">﴿بَل رَّفَعَهُ﴾</span>، <span class="quran-text">﴿هَل لَّكُم﴾</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>٤. لام الاسم</strong></td>
+                                <td>مظهرة دائماً وجوباً (لام أصلية من بنية الكلمة)</td>
+                                <td>لا تدغم أبداً</td>
+                                <td><span class="quran-text">﴿سُلْطَانٌ﴾</span>، <span class="quran-text">﴿أَلْسِنَتِكُمۡ﴾</span>، <span class="quran-text">﴿أَلْوَانِكُمۡ﴾</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>٥. لام الأمر</strong></td>
+                                <td>مظهرة دائماً (لام ساكنة زائدة تدخل على الفعل المضارع مسبوقة بالواو، الفاء، ثم)</td>
+                                <td>لا تدغم أبداً</td>
+                                <td><span class="quran-text">﴿وَلْيُوفُوا﴾</span>، <span class="quran-text">﴿فَلْيَمْدُدْ﴾</span>، <span class="quran-text">﴿ثُمَّ لْيَقْضُوا﴾</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 6. Makhaarij (Articulation Points) -->
+            <section id="makhaarij" class="chapter-card" data-category="makhaarij">
+                <div class="chapter-header">
+                    <div class="chapter-title-wrap">
+                        <div class="chapter-number">٦</div>
+                        <h2 class="chapter-title">مخارج الحروف العربية</h2>
+                    </div>
+                    <span class="tag-badge tag-qalqalah">٥ مخارج عامة - ١٧ خاصة</span>
+                </div>
+                <div class="chapter-body">
+                    <div class="rule-definition">
+                        <strong>المخرج:</strong> محل خروج الحرف وتميزه عن غيره.
+                        <br>المعتمد عند جمهور العلماء (ابن الجزري والخليل بن أحمد) أن المخارج العامة <strong>خمسة</strong>، يتفرع منها <strong>سبعة عشر مخرجاً خاصاً</strong>:
+                    </div>
+
+                    <div class="examples-grid" style="margin-top: 20px;">
+                        <div class="example-box">
+                            <h4 style="color:var(--primary-emerald);"><i class="fa-solid fa-wind"></i> ١. الجوف (مخرج مقدّر)</h4>
+                            <p style="font-size:0.88rem;">الخلاء الواقع داخل الحلق والفم، ويخرج منه <strong>حروف المد الثلاثة</strong>: الألف الساكنة المفتوح ما قبلها، الواو الساكنة المضموم ما قبلها، الياء الساكنة المكسور ما قبلها <span class="quran-text">﴿نُوحِيهَا﴾</span>.</p>
+                        </div>
+
+                        <div class="example-box">
+                            <h4 style="color:var(--primary-emerald);"><i class="fa-solid fa-microphone-lines"></i> ٢. الحلق (٣ مخارج خاصة)</h4>
+                            <p style="font-size:0.88rem;">
+                                • <strong>أقصى الحلق:</strong> (الهمزة والهاء [ء - هـ])<br>
+                                • <strong>وسط الحلق:</strong> (العين والحاء [ع - ح])<br>
+                                • <strong>أدنى الحلق:</strong> (الغين والخاء [غ - خ])
+                            </p>
+                        </div>
+
+                        <div class="example-box" style="grid-column: span 2;">
+                            <h4 style="color:var(--primary-emerald);"><i class="fa-solid fa-language"></i> ٣. اللسان (أعظم المخارج: ١٠ مخارج خاصة لـ ١٨ حرفاً)</h4>
+                            <div style="font-size:0.88rem; display:grid; grid-template-columns: 1fr 1fr; gap:10px; margin-top:8px;">
+                                <div>
+                                    <strong>أقصى اللسان:</strong> القاف (ق) فوق، والكاف (ك) أسفل منه.<br>
+                                    <strong>وسط اللسان (شجر اللسان):</strong> الجيم، الشين، الياء غير المدية (ج، ش، ي).<br>
+                                    <strong>حافة اللسان:</strong> الضاد (ض) من إحدى الحافتين أو هما مع الأضراس، واللام (ل) من أدنى الحافة إلى منتهاها.
+                                </div>
+                                <div>
+                                    <strong>طرف اللسان:</strong><br>
+                                    - النون (ن) والراء (ر) مع ما يحاذيهما من لثة الثنايا العليا.<br>
+                                    - الحروف النطعية: (ط، د، ت) مع أصول الثنايا العليا.<br>
+                                    - الحروف الأسلية: (ص، ز، س) فوق الثنايا السفلى.<br>
+                                    - الحروف اللثوية: (ظ، ذ، ث) مع أطراف الثنايا العليا.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="example-box">
+                            <h4 style="color:var(--primary-emerald);"><i class="fa-solid fa-comment"></i> ٤. الشفتان (مخرجان خاصان)</h4>
+                            <p style="font-size:0.88rem;">
+                                • <strong>بطن الشفة السفلى:</strong> مع أطراف الثنايا العليا يخرج حرف (الفاء [ف]).<br>
+                                • <strong>ما بين الشفتين:</strong> (الباء والميم بانطباق [ب - م]، والواو غير المدية بانفتاح [و]).
+                            </p>
+                        </div>
+
+                        <div class="example-box">
+                            <h4 style="color:var(--primary-emerald);"><i class="fa-solid fa-music"></i> ٥. الخيشوم (مخرج مقدر)</h4>
+                            <p style="font-size:0.88rem;">الخرق المنجذب إلى داخل الفم فوق سقف الحلق، ويخرج منه صوت <strong>الغنة</strong> المركبة في جسم النون والميم.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 7. Sifaat (Letter Characteristics) -->
+            <section id="sifaat" class="chapter-card" data-category="makhaarij">
+                <div class="chapter-header">
+                    <div class="chapter-title-wrap">
+                        <div class="chapter-number">٧</div>
+                        <h2 class="chapter-title">صفات الحروف العربية (المتضادة وغير المتضادة)</h2>
+                    </div>
+                    <span class="tag-badge tag-tafkheem">١٧ صفة</span>
+                </div>
+                <div class="chapter-body">
+                    
+                    <div class="rule-block">
+                        <h3 class="rule-title"><i class="fa-solid fa-arrows-split-up-and-left"></i> أولاً: الصفات التي لها ضد (١٠ صفات في ٥ أزواج)</h3>
+                        <table class="tajweed-table">
+                            <thead>
+                                <tr>
+                                    <th>الصفة</th>
+                                    <th>حروفها</th>
+                                    <th>الصفة المقابلة (الضد)</th>
+                                    <th>حروف الضد</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>الهمس</strong> (جريان النَّفَس)</td>
+                                    <td><span style="font-weight:bold; color:var(--accent-gold-dark);">فَحَثَّهُ شَخْصٌ سَكَتَ</span> (١٠)</td>
+                                    <td><strong>الجهر</strong> (انحباس النَّفَس)</td>
+                                    <td>باقي الحروف (١٩)</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>الشدة</strong> (انحباس الصوت)<br><strong>التوسط / البينية</strong></td>
+                                    <td>الشدة: <span style="font-weight:bold; color:var(--accent-gold-dark);">أَجِدُ قَطٍ بَكَتْ</span> (٨)<br>البينية: <span style="font-weight:bold; color:var(--accent-gold-dark);">لِنْ عُمَر</span> (٥)</td>
+                                    <td><strong>الرخاوة</strong> (جريان الصوت)</td>
+                                    <td>باقي الحروف (١٦)</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>الاستعلاء</strong> (ارتفاع أقصى اللسان)</td>
+                                    <td><span style="font-weight:bold; color:var(--tajweed-tafkheem);">خُصَّ ضَغْطٍ قِظْ</span> (٧) [حروف التفخيم]</td>
+                                    <td><strong>الاستفال</strong> (انخفاض اللسان)</td>
+                                    <td>باقي الحروف (حروف الترقيق)</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>الإطباق</strong> (إلصاق اللسان بالحنك الأعلى)</td>
+                                    <td><span style="font-weight:bold; color:var(--tajweed-tafkheem);">ص، ض، ط، ظ</span> (أقوى الحروف)</td>
+                                    <td><strong>الانفتاح</strong> (افتراق اللسان عن الحنك)</td>
+                                    <td>باقي الحروف</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>الإذلاق</strong> (الخفة والسرعة)</td>
+                                    <td><span style="font-weight:bold; color:var(--accent-gold-dark);">فَرَّ مِنْ لُبٍّ</span> (٦)</td>
+                                    <td><strong>الإصمات</strong> (الثقل والمنع)</td>
+                                    <td>باقي الحروف</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="rule-block">
+                        <h3 class="rule-title"><i class="fa-solid fa-sparkles"></i> ثانياً: الصفات التي لا ضد لها (٧ صفات تزيد النطق بهاءً)</h3>
+                        <div class="examples-grid">
+                            <div class="example-box">
+                                <span class="tag-badge tag-qalqalah">١. القلقلة (قُطْبُ جَدٍّ)</span>
+                                <p style="font-size:0.86rem;">اضطراب المخرج عند النطق بالحرف ساكناً حتى يسمع له نبرة قوية. مراتبها: <em>أكبر</em> عند المشدد الموقوف عليه <span class="quran-text">﴿وَتَ<span class="c-qalqalah">بَّ</span>﴾</span>، <em>كبرى</em> عند المخفف الموقوف عليه <span class="quran-text">﴿الْفَلَ<span class="c-qalqalah">قِ</span>﴾</span>، <em>صغرى</em> في وسط الكلمة أو وصلاً <span class="quran-text">﴿يَ<span class="c-qalqalah">قْ</span>طَعُونَ﴾</span>.</p>
+                            </div>
+                            <div class="example-box">
+                                <span class="tag-badge tag-izhar">٢. الصفير (ص، ز، س)</span>
+                                <p style="font-size:0.86rem;">صوت زائد يشبه صفير الطائر يخرج من بين الثنايا وطرف اللسان، وأقواها الصاد لاستعلائها وإطباقها.</p>
+                            </div>
+                            <div class="example-box">
+                                <span class="tag-badge tag-madd">٣. اللين (الواو والياء الساكنتان)</span>
+                                <p style="font-size:0.86rem;">خروج الحرف بسهولة ويسر من غير كلفة، بشرط أن يسبقا بفتحة مثل: <span class="quran-text">﴿خَ<span class="c-madd">وْ</span>فٍ﴾</span>، <span class="quran-text">﴿بَ<span class="c-madd">يْ</span>تٍ﴾</span>.</p>
+                            </div>
+                            <div class="example-box">
+                                <span class="tag-badge tag-tafkheem">٤. الانحراف والتكرير (ل، ر)</span>
+                                <p style="font-size:0.86rem;"><strong>الانحراف:</strong> ميل صوت الحرف لخروجه عن مخرجه (اللام والراء). <strong>التكرير:</strong> ارتعاد طرف اللسان بالراء ويجب إخفاؤه والاحتراز من المبالغة فيه.</p>
+                            </div>
+                            <div class="example-box">
+                                <span class="tag-badge tag-ikhfa">٥. التفشي والاستطالة</span>
+                                <p style="font-size:0.86rem;"><strong>التفشي:</strong> انتشار الريح في الفم عند النطق بحرف <strong>الشين (ش)</strong>. <strong>الاستطالة:</strong> امتداد الصوت من أول حافة اللسان إلى آخرها بحرف <strong>الضاد (ض)</strong>.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- 8. Tafkheem & Tarqeeq -->
+            <section id="tafkheem-tarqeeq" class="chapter-card" data-category="tafkheem">
+                <div class="chapter-header">
+                    <div class="chapter-title-wrap">
+                        <div class="chapter-number">٨</div>
+                        <h2 class="chapter-title">أحكام التفخيم والترقيق</h2>
+                    </div>
+                    <span class="tag-badge tag-tafkheem">تسمين الحرف وتنحيفه</span>
+                </div>
+                <div class="chapter-body">
+                    <div class="rule-definition">
+                        <strong>التفخيم (التسمين):</strong> سمن يدخل على صوت الحرف فيمتلئ الفم بصداه.
+                        <br><strong>الترقيق (التنحيف):</strong> نحول يدخل على صوت الحرف فلا يمتلئ الفم بصداه.
+                    </div>
+
+                    <div class="rule-block">
+                        <h3 class="rule-title"><i class="fa-solid fa-layer-group"></i> مراتب تفخيم حروف الاستعلاء الخمس</h3>
+                        <p style="font-size:0.9rem; margin-bottom:10px;">حروف <span style="font-weight:bold; color:var(--tajweed-tafkheem);">(خص ضغط قظ)</span> مفخمة دائماً، وتتفاوت في خمس مراتب:</p>
+                        <div class="examples-grid">
+                            <div class="example-box"><span class="tag-badge tag-tafkheem">١. المفتوح وبعده ألف (أعلاها)</span><div class="example-quran"><span class="quran-text">﴿<span class="c-tafkheem">قَا</span>لَ﴾</span> | <span class="quran-text">﴿<span class="c-tafkheem">طَا</span>لَ﴾</span></div></div>
+                            <div class="example-box"><span class="tag-badge tag-tafkheem">٢. المفتوح وليس بعده ألف</span><div class="example-quran"><span class="quran-text">﴿<span class="c-tafkheem">قَ</span>دْ﴾</span> | <span class="quran-text">﴿<span class="c-tafkheem">صَ</span>بَرَ﴾</span></div></div>
+                            <div class="example-box"><span class="tag-badge tag-tafkheem">٣. المضموم</span><div class="example-quran"><span class="quran-text">﴿<span class="c-tafkheem">يَقُو</span>لُ﴾</span> | <span class="quran-text">﴿<span class="c-tafkheem">ضُ</span>رِبَتْ﴾</span></div></div>
+                            <div class="example-box"><span class="tag-badge tag-tafkheem">٤. الساكن</span><div class="example-quran"><span class="quran-text">﴿يَ<span class="c-tafkheem">قْ</span>طَعُونَ﴾</span> | <span class="quran-text">﴿اِ<span class="c-tafkheem">قْ</span>رَأْ﴾</span></div></div>
+                            <div class="example-box"><span class="tag-badge tag-tafkheem">٥. المكسور (أدناها تفخيماً نسبياً)</span><div class="example-quran"><span class="quran-text">﴿<span class="c-tafkheem">قِ</span>يلَ﴾</span> | <span class="quran-text">﴿<span class="c-tafkheem">طِ</span>ينٍ﴾</span></div></div>
+                        </div>
+                    </div>
+
+                    <div class="rule-block">
+                        <h3 class="rule-title"><i class="fa-solid fa-scale-balanced"></i> الحروف التي تدور بين التفخيم والترقيق</h3>
+                        <table class="tajweed-table">
+                            <thead>
+                                <tr>
+                                    <th>الحرف</th>
+                                    <th>حالات التفخيم</th>
+                                    <th>حالات الترقيق</th>
+                                    <th>جواز الوجهين</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>الألف المدية</strong></td>
+                                    <td>تتبع ما قبلها: تفخم بعد المفخم <span class="quran-text">﴿قَالَ﴾</span></td>
+                                    <td>ترقق بعد المرقق <span class="quran-text">﴿كَانَ﴾</span></td>
+                                    <td>-</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>لام لفظ الجلالة (الله)</strong></td>
+                                    <td>إذا سبقت بفتح أو ضم: <span class="quran-text">﴿قَالَ اللَّهُ﴾</span>، <span class="quran-text">﴿عَبْدُ اللَّهِ﴾</span></td>
+                                    <td>إذا سبقت بكسر: <span class="quran-text">﴿بِسْمِ اللَّهِ﴾</span>، <span class="quran-text">﴿قُلِ اللَّهُمَّ﴾</span></td>
+                                    <td>-</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>الراء (ر)</strong></td>
+                                    <td>إذا كانت مفتوحة أو مضمومة، أو ساكنة بعد فتح أو ضم: <span class="quran-text">﴿رَبَّنَا﴾</span>، <span class="quran-text">﴿قُرْآنٌ﴾</span></td>
+                                    <td>إذا كانت مكسورة، أو ساكنة بعد كسر أصلي وليس بعدها حرف استعلاء مفتوح، أو بعد ياء ساكنة: <span class="quran-text">﴿رِزْقاً﴾</span>، <span class="quran-text">﴿فِرْعَوْنَ﴾</span>، <span class="quran-text">﴿قَدِيرٌ﴾</span></td>
+                                    <td>عند الوقف بالسكون على: <span class="quran-text">﴿مِصْرَ﴾</span>، <span class="quran-text">﴿الْقِطْرِ﴾</span>، وصلاً في: <span class="quran-text">﴿فِرْقٍ﴾</span> في الشعراء</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 9. Mudood (Prolongation) -->
+            <section id="mudood" class="chapter-card" data-category="mudood">
+                <div class="chapter-header">
+                    <div class="chapter-title-wrap">
+                        <div class="chapter-number">٩</div>
+                        <h2 class="chapter-title">أحكام المدود وتفصيلاتها في التلاوة</h2>
+                    </div>
+                    <span class="tag-badge tag-madd">أصلي وفرعي</span>
+                </div>
+                <div class="chapter-body">
+                    <div class="rule-definition">
+                        <strong>المد لغةً:</strong> الزيادة. <strong>اصطلاحاً:</strong> إطالة الصوت بحرف من حروف المد الثلاثة (الألف الساكنة المفتوح ما قبلها، الواو الساكنة المضموم ما قبلها، الياء الساكنة المكسور ما قبلها).
+                    </div>
+
+                    <!-- Asli / Tabee'i -->
+                    <div class="rule-block">
+                        <h3 class="rule-title"><span class="tag-badge tag-izhar">١. المد الأصلي (الطبيعي) وملحقاته</span> يمد بمقدار حركتين</h3>
+                        <div class="rule-definition">
+                            هو الذي لا تقوم ذات حرف المد إلا به، ولا يتوقف على سبب من همز أو سكون. يمد بمقدار <strong>حركتين</strong>.
+                            <br><strong>ملحقاته:</strong>
+                            ١. <em>مد البدل الأصلي:</em> تقديم الهمز على حرف المد <span class="quran-text">﴿<span class="c-madd">آ</span>مَنُوا﴾</span>، <span class="quran-text">﴿<span class="c-madd">إِي</span>مَانًا﴾</span>.
+                            ٢. <em>مد العوض:</em> التعويض عن تنوين الفتح عند الوقف بألف مدية <span class="quran-text">﴿عَلِيمًا <span class="c-madd">حَكِيمَا</span>﴾</span>.
+                            ٣. <em>مد الصلة الصغرى:</em> هاء الضمير للمفرد الغائب المذكر بين متحركين ليس بعده همز <span class="quran-text">﴿إِنَّهُۥ <span class="c-madd">كَانَ</span>﴾</span>.
+                            ٤. <em>مد التمكين:</em> التقاء يائين الأولى مشددة مكسورة والثانية ساكنة <span class="quran-text">﴿حُيِّ<span class="c-madd">يتُ</span>م﴾</span>.
+                        </div>
+                    </div>
+
+                    <!-- Far'i (Secondary) -->
+                    <div class="rule-block">
+                        <h3 class="rule-title"><span class="tag-badge tag-madd">٢. المد الفرعي</span> المتوقف على سبب (الهمز أو السكون)</h3>
+                        
+                        <div class="examples-grid">
+                            <div class="example-box">
+                                <span class="tag-badge tag-madd">المد المتصل (واجب)</span>
+                                <p style="font-size:0.86rem;">أن يجتمع حرف المد والهمز في <strong>كلمة واحدة</strong>. مقداره: <strong>٤ أو ٥ حركات</strong> وصلاً، و٦ عند الوقف إن كانت الهمزة متطرفة.</p>
+                                <div class="example-quran"><span class="quran-text">﴿السَّ<span class="c-madd">مَـٰٓ</span>ءِ﴾</span> | <span class="quran-text">﴿جِ<span class="c-madd">يٓ</span>ءَ﴾</span> | <span class="quran-text">﴿سُ<span class="c-madd">وٓ</span>ءَ﴾</span></div>
+                            </div>
+
+                            <div class="example-box">
+                                <span class="tag-badge tag-madd">المد المنفصل (جائز)</span>
+                                <p style="font-size:0.86rem;">أن يكون حرف المد في آخر الكلمة والهمز في أول الكلمة التالية. مقداره: <strong>٤ أو ٥ حركات</strong> من طريق الشاطبية (ويجوز حركتان قصراً من الطيبة).</p>
+                                <div class="example-quran"><span class="quran-text">﴿يَـٰٓ<span class="c-madd">أَيُّ</span>هَا﴾</span> | <span class="quran-text">﴿قُولُ<span class="c-madd">وٓاْ ءَ</span>امَنَّا﴾</span></div>
+                            </div>
+
+                            <div class="example-box">
+                                <span class="tag-badge tag-madd">المد العارض للسكون (جائز)</span>
+                                <p style="font-size:0.86rem;">أن يقع بعد حرف المد سكون عارض بسبب الوقف. مقداره: <strong>القصر (٢)، أو التوسط (٤)، أو الإشباع (٦) حركات</strong>.</p>
+                                <div class="example-quran"><span class="quran-text">﴿الرَّحِ<span class="c-madd">ي</span>مِ﴾</span> | <span class="quran-text">﴿تَعْلَمُ<span class="c-madd">و</span>نَ﴾</span></div>
+                            </div>
+
+                            <div class="example-box">
+                                <span class="tag-badge tag-madd">مد اللين العارض (جائز)</span>
+                                <p style="font-size:0.86rem;">أن تقع واو أو ياء ساكنة مفتوح ما قبلها وبعدها سكون عارض للوقف. مقداره: <strong>٢، ٤، ٦ حركات</strong> عند الوقف فقط.</p>
+                                <div class="example-quran"><span class="quran-text">﴿قُرَ<span class="c-madd">يْ</span>شٍ﴾</span> | <span class="quran-text">﴿خَ<span class="c-madd">وْ</span>فٍ﴾</span></div>
+                            </div>
+
+                            <div class="example-box" style="grid-column: span 2; border: 2px solid var(--tajweed-madd);">
+                                <span class="tag-badge tag-madd" style="background:#fee2e2; color:#b91c1c;">المد اللازم (لازم ٦ حركات دائماً)</span>
+                                <p style="font-size:0.88rem; margin-bottom:8px;">أن يأتي بعد حرف المد سكون أصلي ثابت وصلاً ووقفاً. يمد <strong>٦ حركات لزوماً</strong> بإجماع القراء وينقسم إلى:</p>
+                                <div style="display:grid; grid-template-columns: 1fr 1fr; gap:10px; font-size:0.85rem;">
+                                    <div>
+                                        <strong>١. كلمي مثقل:</strong> بعد حرف المد حرف مشدد في كلمة: <span class="quran-text">﴿الضَّ<span class="c-madd">آلِّ</span>ينَ﴾</span>، <span class="quran-text">﴿الْحَ<span class="c-madd">آقَّ</span>ةُ﴾</span>.<br>
+                                        <strong>٢. كلمي مخفف:</strong> بعد حرف المد سكون غير مشدد في كلمة واحدة (آلآن في موضعي يونس): <span class="quran-text">﴿<span class="c-madd">ءَآلْـَٰٔ</span>نَ﴾</span>.
+                                    </div>
+                                    <div>
+                                        <strong>٣. حرفي مثقل:</strong> في فواتح السور إذا أدغم الحرف بما بعده: <span class="quran-text">﴿ال<span class="c-madd">ـمٓ</span>﴾</span> (اللام تدغم في الميم).<br>
+                                        <strong>٤. حرفي مخفف:</strong> في فواتح السور دون إدغام: <span class="quran-text">﴿<span class="c-madd">قٓ</span>﴾</span>، <span class="quran-text">﴿<span class="c-madd">صٓ</span>﴾</span>، <span class="quran-text">﴿ي<span class="c-madd">ـسٓ</span>﴾</span>.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 10. Letter Relations -->
+            <section id="relations" class="chapter-card" data-category="relations">
+                <div class="chapter-header">
+                    <div class="chapter-title-wrap">
+                        <div class="chapter-number">١٠</div>
+                        <h2 class="chapter-title">علاقات الحروف (التماثل، التجانس، التقارب، التباعد)</h2>
+                    </div>
+                    <span class="tag-badge tag-idgham">أحكام الإدغام الخاص</span>
+                </div>
+                <div class="chapter-body">
+                    <p style="margin-bottom:15px; font-size:0.92rem;">إذا التقى حرفان خطاً ولفظاً انقسمت العلاقة بينهما بحسب المخرج والصفات إلى أربعة أقسام:</p>
+                    
+                    <div class="examples-grid">
+                        <div class="example-box">
+                            <span class="tag-badge tag-idgham">١. المتماثلان</span>
+                            <p style="font-size:0.86rem;">اتفقا مخرجاً وصفة (كالباءين، والكافين). <strong>الصغير:</strong> (أولهما ساكن) حكمه وجوب الإدغام: <span class="quran-text">﴿اضْرِ<span class="c-idgham">ب بِّ</span>عَصَاكَ﴾</span>، <span class="quran-text">﴿يُدْرِك<span class="c-idgham">كُّمُ</span>﴾</span>.</p>
+                        </div>
+                        <div class="example-box">
+                            <span class="tag-badge tag-idgham">٢. المتجانسان</span>
+                            <p style="font-size:0.86rem;">اتفقا مخرجاً واختلفا صفة. مواضع الإدغام الصغير الواجب لحفص: الدال في التاء <span class="quran-text">﴿قَد <span class="c-idgham">تَّ</span>بَيَّنَ﴾</span>، والتاء في الطاء <span class="quran-text">﴿هَمَّت <span class="c-idgham">طَّ</span>ائِفَةٌ﴾</span>، والثاء في الذال <span class="quran-text">﴿يَلْهَث <span class="c-idgham">ذَّٰ</span>لِكَ﴾</span>، والباء في الميم <span class="quran-text">﴿ارْكَب <span class="c-idgham">مَّ</span>عَنَا﴾</span>.</p>
+                        </div>
+                        <div class="example-box">
+                            <span class="tag-badge tag-idgham">٣. المتقاربان</span>
+                            <p style="font-size:0.86rem;">تقاربا مخرجاً وصفة أو مخرجاً فقط. مواضع الإدغام لحفص: اللام في الراء <span class="quran-text">﴿قُل <span class="c-idgham">رَّ</span>بِّ﴾</span>، والقاف في الكاف <span class="quran-text">﴿أَلَمْ نَخْلُ<span class="c-idgham">قكُّ</span>م﴾</span>.</p>
+                        </div>
+                        <div class="example-box">
+                            <span class="tag-badge tag-izhar">٤. المتباعدان</span>
+                            <p style="font-size:0.86rem;">تباعدا مخرجاً واختلفا صفة (كالهمزة مع القاف، أو الحاء مع الميم). <strong>حكمه:</strong> وجوب الإظهار باتفاق.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 11. Waqf & Ibtida -->
+            <section id="waqf-ibtida" class="chapter-card" data-category="waqf">
+                <div class="chapter-header">
+                    <div class="chapter-title-wrap">
+                        <div class="chapter-number">١١</div>
+                        <h2 class="chapter-title">أحكام الوقف والابتداء وعلامات المصحف</h2>
+                    </div>
+                    <span class="tag-badge tag-izhar">فقه التلاوة</span>
+                </div>
+                <div class="chapter-body">
+                    <div class="rule-definition">
+                        قال الإمام علي بن أبي طالب رضي الله عنه في قوله تعالى: ﴿وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا﴾: <br>
+                        <strong>"الترتيل هو تجويد الحروف، ومعرفة الوقوف".</strong>
+                    </div>
+
+                    <div class="rule-block">
+                        <h3 class="rule-title"><i class="fa-solid fa-hand"></i> أقسام الوقف الاختياري الأربعة</h3>
+                        <div class="examples-grid">
+                            <div class="example-box">
+                                <strong style="color:var(--primary-emerald);"><i class="fa-solid fa-circle-check"></i> الوقف التام</strong>
+                                <p style="font-size:0.86rem;">وقف على كلام تم معناه ولا تعلق له بما بعده لفظاً ولا معنى (كرؤوس الآيات ونهايات القصص). <strong>حكمه:</strong> يحسن الوقف عليه والابتداء بما بعده.</p>
+                            </div>
+                            <div class="example-box">
+                                <strong style="color:var(--primary-light);"><i class="fa-solid fa-circle-check"></i> الوقف الكافي</strong>
+                                <p style="font-size:0.86rem;">وقف على كلام تم في ذاته وله تعلق بما بعده في المعنى لا في الإعراب اللفظي. <strong>حكمه:</strong> يحسن الوقف عليه والابتداء بما بعده.</p>
+                            </div>
+                            <div class="example-box">
+                                <strong style="color:var(--accent-gold-dark);"><i class="fa-solid fa-circle-info"></i> الوقف الحسن</strong>
+                                <p style="font-size:0.86rem;">وقف على كلام تم معناه ولكن يتعلق بما بعده لفظاً ومعنى (كالوقف على <em>الحمد لله</em> من الفاتحة). <strong>حكمه:</strong> يحسن الوقف عليه ولا يحسن الابتداء بما بعده إلا إذا كان رأس آية.</p>
+                            </div>
+                            <div class="example-box">
+                                <strong style="color:#dc2626;"><i class="fa-solid fa-triangle-exclamation"></i> الوقف القبيح</strong>
+                                <p style="font-size:0.86rem;">وقف على كلام لم يتم معناه لشدة تعلقه بما بعده، أو يوهم معنى باطلاً وفاسداً كقوله: <span class="quran-text">﴿إِنَّ اللَّهَ لَا يَسْتَحْيِي﴾</span> دون إكمال. <strong>حكمه:</strong> لا يجوز تعمده.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="rule-block">
+                        <h3 class="rule-title"><i class="fa-solid fa-bookmark"></i> دليل رموز ضبط الوقف في المصحف الشريف</h3>
+                        <div style="display:flex; flex-wrap:wrap; gap:10px;">
+                            <span class="stat-chip" style="background:var(--bg-card); color:var(--text-main);"><strong style="color:var(--accent-gold); font-size:1.15rem;">(مـ)</strong> لزوم الوقف</span>
+                            <span class="stat-chip" style="background:var(--bg-card); color:var(--text-main);"><strong style="color:#ef4444; font-size:1.15rem;">(لا)</strong> النهي عن الوقف</span>
+                            <span class="stat-chip" style="background:var(--bg-card); color:var(--text-main);"><strong style="color:var(--primary-emerald); font-size:1.15rem;">(ج)</strong> جواز الوقف بوجهين متساويين</span>
+                            <span class="stat-chip" style="background:var(--bg-card); color:var(--text-main);"><strong style="color:var(--primary-light); font-size:1.15rem;">(صلى)</strong> الوصل أولى مع جواز الوقف</span>
+                            <span class="stat-chip" style="background:var(--bg-card); color:var(--text-main);"><strong style="color:var(--primary-dark); font-size:1.15rem;">(قلى)</strong> الوقف أولى مع جواز الوصل</span>
+                            <span class="stat-chip" style="background:var(--bg-card); color:var(--text-main);"><strong style="color:var(--accent-gold-dark); font-size:1.15rem;">(∴ ∴)</strong> تعانق الوقف</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Interactive Studio Section -->
+            <section id="interactive-studio" class="studio-section">
+                <div class="studio-header">
+                    <div class="quiz-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> تطبيق حي ومباشر</div>
+                    <h2 class="studio-title">مُـخْـتَـبَـرُ أَلْـوَانِ الـتَّـجْـوِيـدِ الـتَّـفَـاعُـلِـي</h2>
+                    <p style="color:var(--text-muted); font-size:0.95rem;">انقر على أي آية أو كلمة ملونة لاستعراض الحكم التجويدي وسبب تطبيقه فورياً</p>
+                </div>
+
+                <div class="tajweed-legend">
+                    <div class="legend-item"><span class="color-dot dot-madd"></span> أحمر: المدود (واجب / لازم / جائز)</div>
+                    <div class="legend-item"><span class="color-dot dot-ghunnah"></span> أخضر: الغنة والمشدد</div>
+                    <div class="legend-item"><span class="color-dot dot-ikhfa"></span> زمردي: الإخفاء الحقيقي والشفوي</div>
+                    <div class="legend-item"><span class="color-dot dot-idgham"></span> بنفسجي: الإدغام بقسميه</div>
+                    <div class="legend-item"><span class="color-dot dot-qalqalah"></span> أزرق: القلقلة ومراتبها</div>
+                    <div class="legend-item"><span class="color-dot dot-tafkheem"></span> بني برتقالي: التفخيم والراءات</div>
+                </div>
+
+                <div style="display:flex; justify-content:center; gap:8px; margin-bottom:18px; flex-wrap:wrap;">
+                    <button class="filter-btn active" onclick="loadVerse(0)">سورة الإخلاص</button>
+                    <button class="filter-btn" onclick="loadVerse(1)">سورة الفلق</button>
+                    <button class="filter-btn" onclick="loadVerse(2)">آية الكرسي (مقطع)</button>
+                    <button class="filter-btn" onclick="loadVerse(3)">سورة النصر</button>
+                </div>
+
+                <div class="interactive-verse-display">
+                    <div id="verseDisplay" class="interactive-verse-text">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+
+                <div id="verseRuleExplanation" class="verse-explanation-card">
+                    <div>
+                        <strong id="expTitle" style="color:var(--primary-emerald);"><i class="fa-solid fa-circle-info"></i> الحكم التجويدي المحدد:</strong>
+                        <p id="expDetail" style="margin-top:4px; font-size:0.92rem;">انقر على أي كلمة أو مقطع ملون بالآية بالأعلى لعرض تفاصيل حكمه ومخرجه وطريقة أدائه الصحيحة.</p>
+                    </div>
+                    <button class="btn-icon" id="playAudioSample" title="الاستماع لتطبيق الحكم" onclick="playVoicePrompt()"><i class="fa-solid fa-volume-high"></i></button>
+                </div>
+            </section>
+
+            <!-- Interactive Tajweed Quiz & Certification -->
+            <section id="tajweed-quiz" class="quiz-section">
+                <div class="quiz-header">
+                    <span class="quiz-badge"><i class="fa-solid fa-graduation-cap"></i> التقييم والقياس</span>
+                    <h2 style="font-family:'Amiri', serif; font-size:2.1rem; color:var(--primary-emerald); margin-top:8px;">اخْـتِـبَـارُ الـتَّـجْـوِيـدِ الـتَّـفَـاعُـلِـي</h2>
+                    <p style="color:var(--text-muted); font-size:0.92rem;">أجب عن الأسئلة التجويدية الموثقة لاختبار فهمك الشامل والحصول على نتيجة تقييمك الفورية</p>
+                </div>
+
+                <div id="quizContainer">
+                    <!-- Populated dynamically via JS -->
+                </div>
+
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-top:20px;">
+                    <div id="quizProgress" style="font-weight:700; color:var(--text-muted);">السؤال ١ من ٦</div>
+                    <div>
+                        <button id="nextQuestionBtn" class="filter-btn active" style="padding:8px 22px; font-size:0.92rem;" onclick="handleNextQuestion()">السؤال التالي <i class="fa-solid fa-arrow-left"></i></button>
+                    </div>
+                </div>
+
+                <div id="quizResultCard" class="quiz-result-card">
+                    <div class="cert-stamp"><i class="fa-solid fa-award"></i></div>
+                    <h3 style="font-family:'Amiri', serif; font-size:1.8rem; color:var(--primary-emerald); margin-bottom:8px;">نَـتِـيـجَـةُ اخْـتِـبَـارِ الـتَّـجْـوِيـدِ الـمُـبَـسَّـط</h3>
+                    <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:15px;">تم إتمام الاختبار بنجاح تحت إشراف المنظومة التعليمية</p>
+                    
+                    <div style="background:var(--bg-cream); border:1.5px solid var(--border-gold); border-radius:12px; padding:18px; max-width:550px; margin:0 auto 18px auto;">
+                        <div style="font-size:1.15rem; font-weight:800; color:var(--primary-dark); margin-bottom:8px;">
+                            الدرجة المحرزة: <span id="finalScore" style="color:var(--accent-gold-dark); font-size:1.5rem;">0</span> / <span id="totalQuestionsCount">6</span>
+                        </div>
+                        <div id="scoreFeedbackText" style="font-size:0.92rem; color:var(--text-main); line-height:1.7;">
+                            بارك الله فيكم ونفع بكم أهل القرآن.
+                        </div>
+                        <hr style="border:0; border-top:1px solid var(--border-color); margin:12px 0;">
+                        <div style="font-size:0.85rem; color:var(--text-muted);">
+                            مشروع التجويد المبسط | إعداد الطالب: <strong>عمر عبدالباقي</strong> | إشراف: <strong>فضيلة الشيخ د. محمود عادل</strong>
+                        </div>
+                    </div>
+
+                    <button class="filter-btn active" onclick="restartQuiz()"><i class="fa-solid fa-rotate-right"></i> إعادة الاختبار</button>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Floating Audio Recitation Controls -->
+    <div class="audio-bar">
+        <button class="audio-btn" id="audioToggleBtn" onclick="toggleGlobalAudio()" title="تشغيل / إيقاف الصوت القرآني">
+            <i class="fa-solid fa-play" id="audioPlayIcon"></i>
+        </button>
+        <div style="text-align:right;">
+            <div style="font-size:0.82rem; font-weight:700; color:var(--primary-emerald);" id="audioTrackTitle">تلاوة سورة الفاتحة بالترتيل</div>
+            <div style="font-size:0.75rem; color:var(--text-muted);">برواية حفص عن عاصم</div>
+        </div>
+        <audio id="globalAudioPlayer" src="https://everyayah.com/data/Husary_128kbps/001001.mp3" preload="none"></audio>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">
+                        <i class="fa-solid fa-book-quran"></i>
+                        <span>بستان التجويد المبسط</span>
+                    </div>
+                    <p class="footer-desc">
+                        موقع ومنصة تعليمية متكاملة وميسرة لأحكام تجويد القرآن الكريم برواية حفص عن عاصم من طريق الشاطبية، تم إعدادها بالاستناد إلى أمهات كتب التجويد ومنظومتي "تحفة الأطفال" للإمام الجمزوري و"المقدمة الجزرية" للإمام ابن الجزري.
+                    </p>
+                    <div class="footer-credits-box">
+                        <p>🎓 <strong>إعداد وتنسيق الطالب:</strong> عمر عبدالباقي</p>
+                        <p>👳‍♂️ <strong>تحت إشراف ومراجعة:</strong> فضيلة الشيخ الدكتور / محمود عادل</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">أبواب التجويد الرئيسية</h4>
+                    <ul class="footer-links">
+                        <li><a href="#noon-tanween"><i class="fa-solid fa-angle-left"></i> أحكام النون الساكنة والتنوين</a></li>
+                        <li><a href="#meem-sakinah"><i class="fa-solid fa-angle-left"></i> أحكام الميم الساكنة</a></li>
+                        <li><a href="#mudood"><i class="fa-solid fa-angle-left"></i> أحكام المدود وتفصيلاتها</a></li>
+                        <li><a href="#makhaarij"><i class="fa-solid fa-angle-left"></i> مخارج الحروف وصفاتها</a></li>
+                        <li><a href="#tafkheem-tarqeeq"><i class="fa-solid fa-angle-left"></i> التفخيم والترقيق والراءات</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">الأدوات التفاعلية</h4>
+                    <ul class="footer-links">
+                        <li><a href="#tajweedSearch"><i class="fa-solid fa-magnifying-glass"></i> محرك البحث التجويدي الفوري</a></li>
+                        <li><a href="#interactive-studio"><i class="fa-solid fa-wand-magic-sparkles"></i> مختبر ألوان التجويد</a></li>
+                        <li><a href="#tajweed-quiz"><i class="fa-solid fa-circle-question"></i> الاختبار التفاعلي والشهادة</a></li>
+                        <li><a href="javascript:window.print()"><i class="fa-solid fa-file-pdf"></i> طباعة الدليل الشامل</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة لكل مسلم ومسلمة ابتغاء وجه الله تعالى | مشروع التجويد المبسط - الطالب: عمر عبدالباقي | إشراف: فضيلة الشيخ الدكتور محمود عادل</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive JavaScript Engine -->
+    <script>
+        // Theme Toggle
+        const themeToggleBtn = document.getElementById('themeToggle');
+        themeToggleBtn.addEventListener('click', () => {
+            const currentTheme = document.documentElement.getAttribute('data-theme');
+            const targetTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', targetTheme);
+            themeToggleBtn.innerHTML = targetTheme === 'dark' ? '<i class="fa-solid fa-sun" style="color:#fde68a;"></i>' : '<i class="fa-solid fa-moon"></i>';
+            localStorage.setItem('tajweed_theme', targetTheme);
+        });
+
+        if (localStorage.getItem('tajweed_theme') === 'dark') {
+            document.documentElement.setAttribute('data-theme', 'dark');
+            themeToggleBtn.innerHTML = '<i class="fa-solid fa-sun" style="color:#fde68a;"></i>';
+        }
+
+        // Search & Category Filters
+        const searchInput = document.getElementById('tajweedSearch');
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const chapterCards = document.querySelectorAll('.chapter-card');
+
+        searchInput.addEventListener('input', (e) => {
+            const query = e.target.value.trim().toLowerCase();
+            chapterCards.forEach(card => {
+                const text = card.textContent.toLowerCase();
+                if (text.includes(query)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const filter = btn.getAttribute('data-filter');
+                if (!filter) return;
+
+                chapterCards.forEach(card => {
+                    const category = card.getAttribute('data-category');
+                    if (filter === 'all' || category === filter) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Interactive Studio Verses
+        const labVerses = [
+            {
+                title: "سورة الإخلاص",
+                html: `﴿ <span class="taj-word" onclick="showRule('قُلْ', 'لام الفعل مظهرة وجوباً، والقاف مفخمة مرتبة ثانية.')">قُلْ</span> <span class="taj-word" onclick="showRule('هُوَ', 'الهاء والواو مرققتان.')">هُوَ</span> <span class="taj-word" onclick="showRule('اللَّهُ', 'لام لفظ الجلالة مفخمة لمجيء الفتحة قبلها.')"><span class="c-tafkheem">اللَّهُ</span></span> <span class="taj-word" onclick="showRule('أَحَدٌ', 'الهمزة والحاء مرققتان، والدال تقلقل قلقلة كبرى عند الوقف.')">أَحَ<span class="c-qalqalah">دٌ</span></span> ۝ <span class="taj-word" onclick="showRule('اللَّهُ', 'لام لفظ الجلالة مفخمة ابتداءً.')"><span class="c-tafkheem">اللَّهُ</span></span> <span class="taj-word" onclick="showRule('الصَّمَدُ', 'الصاد مفخمة مطبقة، والدال مقلقلة كبرى وقفاً.')"><span class="c-tafkheem">الصَّ</span>مَ<span class="c-qalqalah">دُ</span></span> ۝ <span class="taj-word" onclick="showRule('لَمْ يَلِدْ', 'ميم ساكنة مظهرة إظهاراً شفوياً، والدال مقلقلة صغرى.')">لَ<span class="c-tafkheem">مْ</span> يَلِ<span class="c-qalqalah">دْ</span></span> <span class="taj-word" onclick="showRule('وَلَمْ يُولَدْ', 'إظهار شفوي للميم عند الياء، والدال مقلقلة كبرى عند الوقف.')">وَلَ<span class="c-tafkheem">مْ</span> يُولَ<span class="c-qalqalah">دْ</span></span> ۝ <span class="taj-word" onclick="showRule('وَلَمْ يَكُن لَّهُ', 'إظهار شفوي للميم عند الياء، ثم إدغام كامل بغير غنة للنون الساكنة في اللام.')">وَلَمْ يَكُ<span class="c-idgham">ن لَّ</span>هُۥ</span> <span class="taj-word" onclick="showRule('كُفُوًا أَحَدٌ', 'إظهار حلقي للتنوين لمجيء الهمزة بعده، وقلقلة كبرى للدال عند الوقف.')">كُفُوًا <span class="c-tafkheem">أَ</span>حَ<span class="c-qalqalah">دٌ</span></span> ﴾`
+            },
+            {
+                title: "سورة الفلق",
+                html: `﴿ <span class="taj-word" onclick="showRule('قُلْ أَعُوذُ', 'لام فعل مظهرة، والذال حرف لثوي.')">قُلْ أَعُوذُ</span> <span class="taj-word" onclick="showRule('بِرَبِّ الْفَلَقِ', 'الراء مفخمة لفتحها، والقاف مقلقلة كبرى عند الوقف.')">بِ<span class="c-tafkheem">رَ</span>بِّ الْفَلَ<span class="c-qalqalah">قِ</span></span> ۝ <span class="taj-word" onclick="showRule('مِن شَرِّ', 'إخفاء حقيقي للنون الساكنة عند حرف الشين بغنة مرققة حركتين.')">مِ<span class="c-ikhfa">ن شَ</span>رِّ</span> <span class="taj-word" onclick="showRule('مَا خَلَقَ', 'الخاء والقاف مفخمتان واللام بينهما مرققة، وقلقلة القاف عند الوقف.')">مَا <span class="c-tafkheem">خَ</span>لَ<span class="c-qalqalah">قَ</span></span> ۝ <span class="taj-word" onclick="showRule('وَمِن شَرِّ غَاسِقٍ إِذَا', 'إخفاء حقيقي عند الشين، وإظهار حلقي لتنوين غاسقٍ عند همزة إذا.')">وَمِ<span class="c-ikhfa">ن شَ</span>رِّ غَاسِ<span class="c-tafkheem">قٍ إِ</span>ذَا</span> <span class="taj-word" onclick="showRule('وَقَبَ', 'الباء مقلقلة قلقلة كبرى عند الوقف.')">وَقَ<span class="c-qalqalah">بَ</span></span> ۝ <span class="taj-word" onclick="showRule('النَّفَّاثَاتِ', 'النون حرف غنة مشدد يغَنّ حركتين.')">ال<span class="c-ghunnah">نَّ</span>فَّاثَاتِ</span> <span class="taj-word" onclick="showRule('فِي الْعُقَدِ', 'الدال مقلقلة كبرى عند الوقف.')">فِي الْعُقَ<span class="c-qalqalah">دِ</span></span> ۝ <span class="taj-word" onclick="showRule('حَاسِدٍ إِذَا حَسَدَ', 'إظهار حلقي للتنوين عند الهمزة، وقلقلة كبرى للدال وقفاً.')">حَاسِ<span class="c-tafkheem">دٍ إِ</span>ذَا حَسَ<span class="c-qalqalah">دَ</span></span> ﴾`
+            },
+            {
+                title: "آية الكرسي (مقطع)",
+                html: `﴿ <span class="taj-word" onclick="showRule('اللَّهُ لَا إِلَـٰهَ', 'تفخيم لام لفظ الجلالة، ومد منفصل جائز 4 أو 5 حركات في (لَا إِلَـٰهَ).')"><span class="c-tafkheem">اللَّهُ</span> <span class="c-madd">لَآ إِلَـٰهَ</span></span> <span class="taj-word" onclick="showRule('إِلَّا هُوَ الْحَيُّ الْقَيُّومُ', 'مد عارض للسكون عند الوقف 2 أو 4 أو 6 حركات.')">إِلَّا هُوَ الْحَيُّ الْقَيُّ<span class="c-madd">و</span>مُ</span> ۝ <span class="taj-word" onclick="showRule('لَا تَأْخُذُهُۥ سِنَةٌ', 'مد صلة صغرى حركتان في هاء الضمير (تَأْخُذُهُۥ سِنَةٌ).')">لَا تَأْخُذُهُ<span class="c-madd">ۥ</span> سِنَةٌ</span> <span class="taj-word" onclick="showRule('سِنَةٌ وَلَا نَوْمٌ', 'إدغام بغنة ناقص للتنوين في الواو بمقدار حركتين.')">سِنَ<span class="c-idgham">ةٌ وَ</span>لَا نَوْمٌ</span> ﴾`
+            },
+            {
+                title: "سورة النصر",
+                html: `﴿ <span class="taj-word" onclick="showRule('إِذَا جَاءَ', 'مد متصل واجب بمقدار 4 أو 5 حركات لاجتماع حرف المد والهمز في كلمة واحدة.')">إِذَا <span class="c-madd">جَـٰٓءَ</span></span> <span class="taj-word" onclick="showRule('نَصْرُ اللَّهِ', 'الصاد مفخمة ومطبقة، الراء مفخمة، ولام لفظ الجلالة مفخمة لضم الراء قبلها.')">نَ<span class="c-tafkheem">صْرُ اللَّهِ</span></span> <span class="taj-word" onclick="showRule('وَالْفَتْحُ', 'لام قمرية مظهرة، وهمس التاء الساكنة (فَحَثَّهُ شَخْصٌ سَكَتَ).')">وَالْفَ<span class="c-tafkheem">تْ</span>حُ</span> ۝ <span class="taj-word" onclick="showRule('وَرَأَيْتَ النَّاسَ', 'النون حرف غنة مشدد يغن حركتين وجوباً.')">وَرَأَيْتَ ال<span class="c-ghunnah">نَّ</span>اسَ</span> <span class="taj-word" onclick="showRule('يَدْخُلُونَ', 'الدال ساكنة مقلقلة قلقلة صغرى في وسط الكلمة.')">يَ<span class="c-qalqalah">دْ</span>خُلُونَ</span> <span class="taj-word" onclick="showRule('أَفْوَاجًا', 'مد عوض حركتان عند الوقف على تنوين الفتح بألف.')">أَفْوَاجً<span class="c-madd">ا</span></span> ﴾`
+            }
+        ];
+
+        function loadVerse(index) {
+            const verse = labVerses[index];
+            document.getElementById('verseDisplay').innerHTML = verse.html;
+            document.querySelectorAll('#interactive-studio .filter-btn').forEach((btn, idx) => {
+                if (idx === index) btn.classList.add('active');
+                else btn.classList.remove('active');
+            });
+            showRule('المقطع المختار: ' + verse.title, 'انقر على أي كلمة داخل المقطع أعلاه للتعرف على أحكامها التجويدية الدقيقة ومخارج حروفها.');
+        }
+
+        function showRule(word, detail) {
+            document.getElementById('expTitle').innerHTML = '<i class="fa-solid fa-circle-check" style="color:var(--accent-gold);"></i> ' + word;
+            document.getElementById('expDetail').textContent = detail;
+        }
+
+        let isPlayingAudio = false;
+        function toggleGlobalAudio() {
+            const audio = document.getElementById('globalAudioPlayer');
+            const icon = document.getElementById('audioPlayIcon');
+            if (isPlayingAudio) {
+                audio.pause();
+                icon.className = 'fa-solid fa-play';
+                isPlayingAudio = false;
+            } else {
+                audio.play().then(() => {
+                    icon.className = 'fa-solid fa-pause';
+                    isPlayingAudio = true;
+                }).catch(e => {
+                    speakArabic("بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ");
+                    icon.className = 'fa-solid fa-volume-high';
+                });
+            }
+        }
+
+        function playVoicePrompt() {
+            const title = document.getElementById('expTitle').textContent;
+            const detail = document.getElementById('expDetail').textContent;
+            speakArabic(title + ". " + detail);
+        }
+
+        function speakArabic(text) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'ar-SA';
+                utterance.rate = 0.9;
+                window.speechSynthesis.speak(utterance);
+            }
+        }
+
+        loadVerse(0);
+
+        // Quiz Questions Data Bank
+        const quizQuestions = [
+            {
+                q: "ما هو حكم النون الساكنة في قوله تعالى: ﴿مِن بَعْدِ﴾؟",
+                options: ["إظهار حلقي", "إقلاب", "إدغام بغنة", "إخفاء حقيقي"],
+                correct: 1,
+                explanation: "حكمها الإقلاب، لأن النون الساكنة جاء بعدها حرف الباء فتُقلب ميماً مخفاة بغنة حركتين."
+            },
+            {
+                q: "كم عدد حروف الإظهار الحلقي، وما هي؟",
+                options: ["٤ حروف (ينمو)", "٦ حروف (ء، هـ، ع، ح، غ، خ)", "١٥ حرفاً (صف ذا ثنا...)", "حرف واحد (الباء)"],
+                correct: 1,
+                explanation: "حروف الإظهار الحلقي ستة: الهمزة والهاء والعين والحاء والغين والخاء (أخي هاك علماً حازه غير خاسر)."
+            },
+            {
+                q: "ما مقدار مد المد اللازم الكلمي المثقل مثل ﴿الضَّالِّينَ﴾؟",
+                options: ["حركتان جوازاً", "٤ أو ٥ حركات", "٦ حركات لزوماً", "جواز القصر والتوسط"],
+                correct: 2,
+                explanation: "المد اللازم يمد بمقدار ٦ حركات لزوماً باتفاق جميع القراء لاجتماع حرف المد مع السكون الأصلي المشدد."
+            },
+            {
+                q: "ما هو الحكم التجويدي للميم الساكنة في قوله تعالى: ﴿عَلَيْهِمْ وَلَا الضَّالِّينَ﴾؟",
+                options: ["إخفاء شفوي", "إظهار شفوي مع شدة التحذير", "إدغام متماثلين", "إقلاب"],
+                correct: 1,
+                explanation: "إظهار شفوي، ويجب الحذر الشديد من إخفاء الميم عند الواو لاتحاد المخرج بينهما."
+            },
+            {
+                q: "ما هي الحروف المجموعة في جملة (قُطْبُ جَدٍّ)؟",
+                options: ["حروف الصفير", "حروف الهمس", "حروف القلقلة", "حروف الاستعلاء"],
+                correct: 2,
+                explanation: "حروف القلقلة الخمسة هي: القاف والطاء والباء والجيم والدال، وتضطرب عند النطق بها ساكنة."
+            },
+            {
+                q: "متى ترقق لام لفظ الجلالة (اللَّه)؟",
+                options: ["إذا سُبقت بفتح", "إذا سُبقت بضم", "إذا سُبقت بكسر", "ترقق دائماً"],
+                correct: 2,
+                explanation: "ترقق لام لفظ الجلالة إذا سُبقت بكسر مثل: ﴿بِسْمِ اللَّهِ﴾ و﴿قُلِ اللَّهُمَّ﴾."
+            }
+        ];
+
+        let currentQuestionIdx = 0;
+        let score = 0;
+        let answered = false;
+
+        function renderQuizQuestion() {
+            answered = false;
+            const container = document.getElementById('quizContainer');
+            const qData = quizQuestions[currentQuestionIdx];
+            document.getElementById('quizProgress').textContent = `السؤال ${currentQuestionIdx + 1} من ${quizQuestions.length}`;
+            document.getElementById('nextQuestionBtn').style.display = 'none';
+
+            let optionsHtml = '';
+            qData.options.forEach((opt, idx) => {
+                optionsHtml += `<button class="quiz-option-btn" onclick="selectQuizOption(${idx}, this)">
+                    <span>${opt}</span>
+                    <i class="fa-regular fa-circle"></i>
+                </button>`;
+            });
+
+            container.innerHTML = `
+                <div class="quiz-card">
+                    <div class="quiz-question">
+                        <span style="background:var(--primary-emerald); color:white; width:28px; height:28px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; font-size:0.85rem;">${currentQuestionIdx + 1}</span>
+                        <span>${qData.q}</span>
+                    </div>
+                    <div class="quiz-options">${optionsHtml}</div>
+                    <div id="quizFeedback" class="quiz-feedback"></div>
+                </div>
+            `;
+        }
+
+        function selectQuizOption(selectedIdx, btnElement) {
+            if (answered) return;
+            answered = true;
+            const qData = quizQuestions[currentQuestionIdx];
+            const feedbackEl = document.getElementById('quizFeedback');
+            const allBtns = document.querySelectorAll('.quiz-option-btn');
+
+            if (selectedIdx === qData.correct) {
+                score++;
+                btnElement.classList.add('correct');
+                btnElement.querySelector('i').className = 'fa-solid fa-circle-check';
+                feedbackEl.className = 'quiz-feedback show success';
+                feedbackEl.innerHTML = `<i class="fa-solid fa-circle-check"></i> إجابة صحيحة وموفقة! ${qData.explanation}`;
+            } else {
+                btnElement.classList.add('wrong');
+                btnElement.querySelector('i').className = 'fa-solid fa-circle-xmark';
+                allBtns[qData.correct].classList.add('correct');
+                allBtns[qData.correct].querySelector('i').className = 'fa-solid fa-circle-check';
+                feedbackEl.className = 'quiz-feedback show error';
+                feedbackEl.innerHTML = `<i class="fa-solid fa-circle-exclamation"></i> إجابة غير صحيحة. الصواب: (${qData.options[qData.correct]}). ${qData.explanation}`;
+            }
+
+            document.getElementById('nextQuestionBtn').style.display = 'inline-block';
+            if (currentQuestionIdx === quizQuestions.length - 1) {
+                document.getElementById('nextQuestionBtn').innerHTML = 'عرض النتيجة والشهادة <i class="fa-solid fa-award"></i>';
+            }
+        }
+
+        function handleNextQuestion() {
+            if (currentQuestionIdx < quizQuestions.length - 1) {
+                currentQuestionIdx++;
+                renderQuizQuestion();
+            } else {
+                showFinalResults();
+            }
+        }
+
+        function showFinalResults() {
+            document.getElementById('quizContainer').style.display = 'none';
+            document.getElementById('nextQuestionBtn').style.display = 'none';
+            document.getElementById('quizProgress').style.display = 'none';
+            const resultCard = document.getElementById('quizResultCard');
+            resultCard.classList.add('active');
+            
+            document.getElementById('finalScore').textContent = score;
+            document.getElementById('totalQuestionsCount').textContent = quizQuestions.length;
+
+            const feedbackText = document.getElementById('scoreFeedbackText');
+            if (score === quizQuestions.length) {
+                feedbackText.innerHTML = "ما شاء الله تبارك الله! درجة ممتازة وتامة (١٠٠٪). تدل على إتقان رفيع لأحكام التجويد النظرية والتطبيقية.";
+            } else if (score >= 4) {
+                feedbackText.innerHTML = "أحسنت بارك الله فيك! نتيجة طيبة جداً، مع إمكانية مراجعة القواعد الدقيقة للمزيد من الرسوخ.";
+            } else {
+                feedbackText.innerHTML = "محاولة جيدة، ونوصي بمراجعة أبواب النون الساكنة والمدود والمخارج في الموقع لإتقان التلاوة.";
+            }
+        }
+
+        function restartQuiz() {
+            currentQuestionIdx = 0;
+            score = 0;
+            answered = false;
+            document.getElementById('quizResultCard').classList.remove('active');
+            document.getElementById('quizContainer').style.display = 'block';
+            document.getElementById('quizProgress').style.display = 'block';
+            renderQuizQuestion();
+        }
+
+        renderQuizQuestion();
+    </script>
+</body>
+</html>
